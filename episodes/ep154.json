@@ -1,0 +1,17 @@
+{"id": "ep154", "title": "しずかな あさ", "summary": "誰とも話したくない朝、ひとりで静かにいたい自分をわがままだと責めるハナ。ロボしずは「しずかなあさは、こころのみずやり」と寄り添う。ぼくも静かにしてるねと言ったロボしずは、すぐに大きないびきをかいて寝ていた。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"closed"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。ちいさい こえで いい？"}},
+  {"hana":{"eyes":"sad"},"cam":"mid","say":{"who":"hana","text":"きょうの あさは、だれとも はなしたく ないの。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ひとりで しずかに、いたい あさ？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"そう。でも、なんだか わがまま みたいで。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"みんなに わるいなって、おもっちゃう。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"しずかな あさは、こころの みずやり だよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナが ハナに もどる じかん、だいじに して。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。きょうは ゆっくり する。"}},
+  {"robo":{"pose":"shy"},"music":"playful","say":{"who":"robo","text":"じゃあ ぼくも、しずかに してるね。"}},
+  {"robo":{"pose":"sleep"},"fx":["puff"],"sfx":["yawn_zz"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ぐう… ぐおお… ぐう…"}},
+  {"hana":{"eyes":"open"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ロボしず、いびき すごく おおきい。"}},
+  {"robo":{"pose":"surprise"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あれ？ しずかに ねてた つもり…"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ひとりの あさも、じぶんへの やさしさ。"}}
+ ]}

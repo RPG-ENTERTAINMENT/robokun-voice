@@ -1,0 +1,17 @@
+{"id": "ep156", "title": "かわったね", "summary": "初めて頼みを断ったら「変わったね」と言われ、嫌な花になったのかと悩むハナ。ロボしずは「いやっていえるハナも、ちゃんとやさしいハナ」と寄り添う。ぼくも変わったと胸をはるロボしず…右足から歩くようにしただけで、すぐ転んだ。", "time": "day", "weather": "leaves", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"このまえ、はじめて たのみを ことわったの。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"そしたら、ハナ かわったねって いわれた。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"わたし、いやな はなに なっちゃった かな。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナは、じぶんを まもれた だけ だよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"いやって いえる ハナも、ちゃんと やさしい ハナ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"かわったなら、すてきに かわったんだよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。このままの わたしで いく。"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくも さいきん、かわったんだ。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、どこが かわったの？"}},
+  {"robo":{"pose":"smile"},"cam":"close","focus":"robo","say":{"who":"robo","text":"みぎあしから あるく ことに した。"}},
+  {"robo":{"pose":"surprise","do":"trip"},"fx":["puff"],"sfx":["bonk"],"say":{"who":"robo","text":"いち、に… わあっ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ころぶ ところは、かわって ないね。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"robo","text":"じぶんを まもる へんかは、せいちょう だよ。"}}
+ ]}

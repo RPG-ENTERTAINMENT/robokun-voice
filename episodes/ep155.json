@@ -1,0 +1,17 @@
+{"id": "ep155", "title": "かえして ほしい", "summary": "友だちに貸したリボンがずっと返ってこないのに、言い出せないハナ。ロボしずは「かしたやさしさも、かえってきていい」と寄り添う。でもロボしずが今さしている傘は…前にハナから借りたままのものだった。", "time": "day", "weather": "rain", "music": "rainy", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"robo":{"carry":"umbrella"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"ともだちに かした リボンが、かえって こないの。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"まえに かした ものも、ずっと そのまま。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"cam":"mid","focus":"both","say":{"who":"robo","text":"かえしてって、いえないの？"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"いったら、けちだって おもわれ そうで。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"かえしてって いうのは、いじわるじゃ ないよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"かした やさしさも、かえって きて いいんだよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ちゃんと いえる なかが、ほんとの ともだち。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。やさしく いって みる。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ところで ロボしず、その かさ…"}},
+  {"robo":{"pose":"surprise"},"fx":["sweat"],"sfx":["oops"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あっ。まえに ハナに かりた やつ だ。"}},
+  {"robo":{"pose":"trouble","do":"hop"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"robo","text":"かえします！ ごめんなさい！"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ちゃんと かえって きたね。ありがとう。"}}
+ ]}

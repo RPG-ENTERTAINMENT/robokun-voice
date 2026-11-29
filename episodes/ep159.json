@@ -1,0 +1,17 @@
+{"id": "ep159", "title": "ゆきの ごほうび", "summary": "雪の季節、街は恋人たちばかりで少しさみしいハナ。ロボしずは「いちばんあいしていいあいては、じぶん」と背中を押し、ハナは自分に贈り物をすることに。ロボしずも自分に手紙を書いたが…字が下手すぎて自分でも読めなかった。", "time": "night", "weather": "snow", "music": "night", "robo_x": 910, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"open"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。ゆきが ふってきたね。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"ふゆは、みんな こいびとと すごす きせつ。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"まちは ふたりづれ ばかりで、すこし さみしい。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"だから ことしは、じぶんに おくりもの したいの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"cam":"mid","focus":"both","say":{"who":"robo","text":"それ、すごく すてき！"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"でも、じぶんに あげるって へんかな。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"いちばん あいして いい あいては、じぶん だよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"がんばった ハナに、ごほうび あげよう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。わたしに、ありがとうの はなかざり。"}},
+  {"robo":{"pose":"win","carry":"note"},"music":"playful","say":{"who":"robo","text":"ぼくも じぶんに、てがみを かいたよ！"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"なんて かいたの？"}},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"…よめない。じが へた すぎて。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"じぶんを あいする ふゆも、すてきな こい。"}}
+ ]}

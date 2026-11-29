@@ -1,0 +1,17 @@
+{"id": "ep157", "title": "うわさばなし", "summary": "近所の花たちに「どうしてずっと一人なのかしら」と噂されてしまったハナ。ロボしずは「うわさはかぜとおなじ、すぐどこかへいく」と寄り添う。ロボしずにも噂がある…「あの石はたまに動くらしい」。それは本当だった。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。きこえ ちゃったの。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"となりの はなたちが、わたしの はなし してた。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"どうして ずっと ひとり なのかしらって。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナの ことは、ハナが いちばん しってる。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"うわさは かぜと おなじ。すぐ どこかへ いくよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ひとりで さいてる ハナは、じゅうぶん すてき。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。きにしないで さいてる。"}},
+  {"robo":{"pose":"smile"},"music":"playful","say":{"who":"robo","text":"ぼくにも、うわさ あるんだよ。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、どんな うわさ？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あの いし、たまに うごくらしい って。"}},
+  {"hana":{"eyes":"happy"},"robo":{"do":"hop"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"それ、ほんとう だね。"}},
+  {"robo":{"pose":"joy"},"sfx":["ding"],"say":{"who":"robo","text":"しーっ。みんなには ないしょ だよ。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"わたしの しあわせは、わたしが しってる。"}}
+ ]}

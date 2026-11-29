@@ -1,0 +1,17 @@
+{"id": "ep158", "title": "おばあちゃん", "summary": "年の瀬になると、いつも頭をなでてくれた祖母を思い出してしまうハナ。ロボしずは「さみしいのは、たくさんあいしてもらったしるし」とそっと寄り添う。かわりになでてあげると手をのばしたロボしずは…届かずに、つま先立ちでころんだ。", "time": "night", "weather": "snow", "music": "night", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"closed"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。ゆき、きれいだね。"}},
+  {"hana":{"eyes":"sad"},"cam":"mid","say":{"who":"hana","text":"としの くれは、おばあちゃんを おもいだすの。"}},
+  {"hana":{"eyes":"closed"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"いつも、あたまを なでて くれたんだ。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"もう あえないの、まだ さみしい。"}},
+  {"robo":{"pose":"sad"},"cam":"mid","focus":"both","say":{"who":"robo","text":"そっか。だいすき だったんだね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"さみしいのは、たくさん あいして もらった しるし。"}},
+  {"robo":{"pose":"smile"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"おばあちゃんの やさしさは、ハナの なかに いるよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。おばあちゃん、ありがとう。"}},
+  {"robo":{"pose":"cheer"},"music":"playful","say":{"who":"robo","text":"きょうは ぼくが、なでて あげる！"}},
+  {"robo":{"pose":"trouble","do":"hop"},"sfx":["wobble"],"cam":"close","focus":"robo","say":{"who":"robo","text":"んー… んー… とどか ない…"}},
+  {"robo":{"pose":"surprise","do":"trip"},"fx":["puff"],"sfx":["bonk"],"say":{"who":"robo","text":"わあっ！ ころんだ…"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ふふ。おばあちゃんも、わらってる きが する。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["hearts"],"music":"lullaby","cam":"wide","focus":"both","dur":3,"say":{"who":"robo","text":"あいされた きおくは、ずっと ハナを あたためる。"}}
+ ]}

@@ -1,0 +1,17 @@
+{"id": "ep161", "title": "たすけてって", "summary": "仕事が山積みでも「手伝って」と言えずに抱え込むハナ。ロボしずは「たすけてって いえるのも、ちからの ひとつ」と励ます。ロボしずも手伝ってもらうのが得意…ただし毎回自分の苔を洗ってもらうだけ。", "time": "sunset", "weather": "leaves", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"しごとが たまって、おわらないの。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"でも、てつだってって いえなくて。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"めいわく かけたら いけないって。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナ、ひとりで ぜんぶ もってたんだね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"たすけてって いえるのも、ちからの ひとつ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"たよられると、うれしい ひとも いるよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…あした、ひとつ だけ たのんで みる。"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくは たのむの、とくい なんだ。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"へえ、なにを たのむの？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あたまの こけ、あらって くださいって。"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"それ、まいにち あめさんに だよね。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"たよって いいよ。ひとりじゃ ないから。"}}
+ ]}

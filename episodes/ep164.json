@@ -1,0 +1,17 @@
+{"id": "ep164", "title": "カウントダウン", "summary": "大みそかの夜、カウントダウンに「おめでとう」を送る相手がいないハナ。ロボしずは「さいしょの おめでとうは、じぶんに いっていい」と寄り添う。ロボしずも一緒に数えるが、張り切りすぎて年が明ける前に寝てしまった。", "time": "night", "weather": "snow", "music": "night", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。もうすぐ あたらしい とし。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"みんな、だれかに おめでとうって おくるよね。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたしには、おくる ひとが いないの。"}},
+  {"robo":{"pose":"sad"},"cam":"mid","focus":"both","say":{"who":"robo","text":"しずかな よるは、さみしく なるね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"さいしょの おめでとうは、じぶんに いっていい。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ことしも がんばったねって、いって あげよう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。いっしょに かぞえて くれる？"}},
+  {"robo":{"pose":"win"},"music":"playful","fx":["ding"],"say":{"who":"robo","text":"まかせて！ じゅう、きゅう、はち…"}},
+  {"robo":{"pose":"tired"},"say":{"who":"robo","text":"なな…ろく…ご…"}},
+  {"robo":{"pose":"sleep"},"sfx":["yawn_zz"],"cam":"close","focus":"robo","say":{"who":"robo","text":"よん…むにゃ…"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"…ねちゃった。さん、に、いち。"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"say":{"who":"hana","text":"あけまして おめでとう、わたし。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"いちばん さいしょに、じぶんを いわおう。"}}
+ ]}

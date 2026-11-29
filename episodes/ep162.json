@@ -1,0 +1,18 @@
+{"id": "ep162", "title": "すきな こと", "summary": "好きなことを恋人に笑われて、隠したくなるハナ。ロボしずは「すきな ことは、ハナの ひかる ところ」と寄り添う。ロボしずの趣味は苔の観察…ただし自分の頭の苔は一度も見られない。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。わたしの しゅみ、へん？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"くもの かたちを、まいにち かいてるの。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"あのひとに、こどもみたいって わらわれた。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"もう、かくして おこうかな。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"わらわれると、しゅんと しちゃうよね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"すきな ことは、ハナの ひかる ところ だよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"だれに わらわれても、すきで いていい。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。あしたも、くもを かくね。"}},
+  {"robo":{"pose":"smile"},"music":"playful","say":{"who":"robo","text":"ぼくにも しゅみが あるんだ。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、なに なに？"}},
+  {"robo":{"pose":"love"},"fx":["hearts"],"cam":"close","focus":"robo","say":{"who":"robo","text":"こけの かんさつ。いちばん すきな こけは…"}},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"sfx":["oops"],"say":{"who":"robo","text":"あたまの うえ。いちども みえない。"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"じゃあ、わたしが かわりに みてあげる。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"すきな ことが ある あなたは、すてき。"}}
+ ]}

@@ -1,0 +1,17 @@
+{"id": "ep165", "title": "おきられない あさ", "summary": "冬の朝、なんだか力が出なくて起きられない自分を責めるハナ。ロボしずは「うごけない ひは、ねっこを やすめる ひ」と寄り添う。ロボしずも冬はなかなか起きられない…頭の苔がお布団みたいで気持ちよすぎるから。", "time": "morning", "weather": "snow", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"closed"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。けさも おきられなかった。"}},
+  {"hana":{"eyes":"sad"},"cam":"mid","say":{"who":"hana","text":"ふゆに なると、ちからが でないの。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"なまけてるって、じぶんを せめちゃう。"}},
+  {"robo":{"pose":"sad"},"cam":"mid","focus":"both","say":{"who":"robo","text":"せめなくて いいよ、ハナ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"うごけない ひは、ねっこを やすめる ひ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"はるに さくために、ちからを ためてるんだよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…そっか。ゆっくりで いいんだね。"}},
+  {"robo":{"pose":"shy"},"music":"playful","say":{"who":"robo","text":"じつは ぼくも、ふゆは おきられない。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、ロボしずも？"}},
+  {"robo":{"pose":"love"},"fx":["hearts"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あたまの こけが、ふかふかの おふとんで。"}},
+  {"robo":{"pose":"sleep"},"sfx":["yawn_zz"],"say":{"who":"robo","text":"…いまも、ちょっと ねむい。"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"おふとん、ずっと あたまに あるんだね。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"やすむ ひも、ちゃんと だいじな ひ。"}}
+ ]}

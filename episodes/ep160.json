@@ -1,0 +1,18 @@
+{"id": "ep160", "title": "はつゆきの ひ", "summary": "初雪の夜、昔好きだった人を思い出して胸が痛むハナ。ロボしずは「おもいだすのは、ちゃんと すきだった しるし」と寄り添う。ロボしずも雪を見ると思い出す人がいる…去年作った雪だるま、春に溶けて会えなくなった。", "time": "night", "weather": "snow", "music": "night", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。ゆき、ふってきたね。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"はつゆきを みると、おもいだす ひとが いるの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"むかしの、すきな ひと？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"いっしょに ゆきを みた ひと。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"もう あえないのに、むねが いたいの。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"いたいのは、わすれなくて いいから だよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"おもいだすのは、ちゃんと すきだった しるし。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"その きもちと いっしょに、ゆきを みよう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。きれいな おもいでに する。"}},
+  {"robo":{"pose":"sad"},"music":"playful","say":{"who":"robo","text":"ぼくも ゆきで おもいだす ひとが いるよ。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、ロボしずにも？"}},
+  {"robo":{"pose":"shy"},"fx":["tears"],"cam":"close","focus":"robo","say":{"who":"robo","text":"きょねんの ゆきだるま。はるに とけちゃった。"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ことしも また、あえるよ。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"すきだった きもちは、とけずに のこる。"}}
+ ]}

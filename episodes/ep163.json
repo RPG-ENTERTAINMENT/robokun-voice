@@ -1,0 +1,17 @@
+{"id": "ep163", "title": "さいごに よばれる", "summary": "いつも最後に誘われる「おまけ」の友達だと感じるハナ。ロボしずは「よばれた じゅんばんで、ハナの ねうちは きまらない」と寄り添う。ロボしずもいつも最後に呼ばれる…かくれんぼで、誰にも見つけてもらえないから。", "time": "day", "weather": "petals", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"みんなの あつまり、いつも さいごに しるの。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたし、おまけ なのかなって。"}},
+  {"robo":{"pose":"sad"},"cam":"mid","focus":"both","say":{"who":"robo","text":"それは、さみしかったね。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"でも ハナは、ちゃんと よばれてる。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"よばれた じゅんばんで、ねうちは きまらないよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ぼくには ハナが、いちばん さいしょ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…ありがとう。すこし かるく なった。"}},
+  {"robo":{"pose":"trouble"},"music":"playful","say":{"who":"robo","text":"ぼくも いつも、さいごに よばれるよ。"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、なんの とき？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"かくれんぼ。こけで、いわに みえるから。"}},
+  {"hana":{"eyes":"happy"},"sfx":["boing"],"cam":"mid","focus":"both","say":{"who":"hana","text":"それ、かくれるのが うますぎ だね。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"あなたは、おまけ なんかじゃ ない。"}}
+ ]}

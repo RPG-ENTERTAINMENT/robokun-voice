@@ -1,8 +1,9 @@
 done 143.28
 total 143.28
 built /home/runner/work/robokun-voice/robokun-voice/aud_work/aud12/audition_12.mp4
-duration 143.266667
-youtube ok yPwrZnZqYzY {'uploadStatus': 'uploaded', 'privacyStatus': 'unlisted', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False}
+preview /home/runner/work/robokun-voice/robokun-voice/aud_work/aud12/audition_12_p30.mp4
+duration 30.0
+youtube ok 5Z2L_jOhDgI {'uploadStatus': 'uploaded', 'privacyStatus': 'unlisted', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False}
 thumbnail ok
  /opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/google/api_core/_python_version_support.py:212: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
   warnings.warn(message, FutureWarning)

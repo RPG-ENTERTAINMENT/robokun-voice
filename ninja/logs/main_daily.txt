@@ -1,5 +1,5 @@
-/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/google/api_core/_python_version_support.py:212: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+/home/runner/venv/lib/python3.10/site-packages/google/api_core/_python_version_support.py:212: FutureWarning: You are using a non-supported Python version (3.10.22). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
   warnings.warn(message, FutureWarning)
-+ python ninja/engine/render.py ninja/out/ep024.json ninja/out/ninja_2026-12-02_0.mp4
++ python ninja/engine/render.py ninja/out/ep025.json ninja/out/ninja_2026-12-03_0.mp4
 seconds 33.0
-uploaded 24 pgdPzHbwROI {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': '2026-12-02T03:00:00Z'}
+uploaded 25 m1_N9UrLqUQ {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': '2026-12-03T03:00:00Z'}

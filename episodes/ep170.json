@@ -1,0 +1,18 @@
+{"id": "ep170", "title": "たのしい やく", "summary": "いつもみんなの「たのしい役」で、悲しい顔を見せられないハナ。ロボしずは「わらって ないハナも、ぼくは だいすき」と寄り添い、今日はぼくが楽しい役をすると張り切る。でも渾身のだじゃれ「ふとんが ふっとんだ」は大すべり…悲しくなったのはロボしずだった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。つかれちゃった。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"わたし、いつも たのしい やく なの。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"たのしい やく？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"かなしい かおを すると、らしくないって。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ほんとは ないたい ひも あるのに。"}},
+  {"robo":{"pose":"smile"},"cam":"mid","focus":"both","say":{"who":"robo","text":"ないたい ひが あって、あたりまえだよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"わらって ない ハナも、だいすきだよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"きょうは ぼくが、たのしい やく！"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…ほんと？ じゃあ、おねがい。"}},
+  {"robo":{"pose":"win"},"music":"playful","cam":"close","focus":"robo","say":{"who":"robo","text":"ふとんが、ふっとんだ！"}},
+  {"hana":{"eyes":"open"},"sfx":["drip"],"cam":"mid","focus":"both","say":{"who":"hana","text":"…………うん。"}},
+  {"robo":{"pose":"sad"},"fx":["tears"],"cam":"close","focus":"robo","say":{"who":"robo","text":"…ぼく、いま かなしく なった。"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ふふっ。きょうは かなしい やく、こうたい ね。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"robo","text":"かなしい ひは、わけっこ しよう。"}}
+ ]}

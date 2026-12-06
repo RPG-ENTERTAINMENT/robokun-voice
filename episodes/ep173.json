@@ -1,0 +1,18 @@
+{"id": "ep173", "title": "いちばん さむい", "summary": "一年でいちばん寒い雪の週、ぬくもりをくれる人がいないとうつむくハナ。ロボしずは「ぬくもりは、ハナの なかにも ちゃんと ある」と寄り添い、ハナはうれしかった思い出で心を温める。ロボしずもぴょんぴょん跳ねて温まったが…かいた汗がつららになった。", "time": "night", "weather": "snow", "music": "night", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。さむいね。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"ことしで いちばん さむい しゅう だって。"}},
+  {"robo":{"pose":"tired"},"fx":["shake"],"say":{"who":"robo","text":"ぼくも、かちかち。"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"あたためて くれる ひとも、いないの。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"こころまで、こおっちゃい そう。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"うれしかった こと、おもいだして みて。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"ぬくもりは、ハナの なかにも あるよ。"}},
+  {"hana":{"eyes":"closed"},"cam":"close","focus":"hana","say":{"who":"hana","text":"はるの おひさま。みんなの わらいごえ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","cam":"mid","focus":"both","say":{"who":"hana","text":"…ほんとだ。ぽかぽか して きた。"}},
+  {"robo":{"pose":"cheer","do":"hop"},"music":"playful","sfx":["boing"],"say":{"who":"robo","text":"ぼくも、うごいて あたためる！"}},
+  {"robo":{"pose":"joy","do":"hop"},"fx":["sweat"],"sfx":["boing"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ぽかぽか！ あせ かいて きた！"}},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ロボしず、あたまに なにか…"}},
+  {"robo":{"pose":"surprise"},"fx":["shake"],"sfx":["wobble"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あせが、つららに なってる！"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"trouble"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ふふ。じぶんの ぬくもりで、とかそうね。"}}
+ ]}

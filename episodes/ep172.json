@@ -1,0 +1,18 @@
+{"id": "ep172", "title": "そっと はなれる", "summary": "好きになった人には、もう大切な人がいた。気持ちに気づいたハナは、そっと離れることを選ぶ。ロボしずは「すきに なった ハナは、なにも わるくない」と寄り添う。ロボしずもゆずったことがある…ひなたの一番いい場所を、先に寝ていたねこに。", "time": "sunset", "weather": "leaves", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"すきに なった ひとが いるの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"すきな ひと？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"でも、もう たいせつな ひとが いたの。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"だから、そっと はなれる ことに した。"}},
+  {"robo":{"pose":"sad"},"cam":"mid","focus":"both","say":{"who":"robo","text":"それは、すごく いたかったね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"すきに なった ハナは、なにも わるくない。"}},
+  {"robo":{"pose":"smile"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"はなれるのも、やさしい すき だよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ありがとう、ロボしず。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずも、ゆずった こと ある？"}},
+  {"robo":{"pose":"think"},"cam":"close","focus":"robo","say":{"who":"robo","text":"ある。いちばん すきな ばしょ。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"どこ なの？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ひなた。ねこが さきに ねてたの。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ふふ。やさしい すき、だね。"}}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "ep168", "title": "もくひょう なし", "summary": "新年、みんなが大きな目標を発表するなか、何も思いつかない自分にがっかりするハナ。ロボしずは「さいて いる だけで、もう まんてん」と寄り添う。ロボしずにも今年の目標がある…「ハナのとなりにいること」で、言った瞬間に達成していた。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"みんな ことしの もくひょう、すごいの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"すごい もくひょう？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたし、なにも おもいつかないの。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"おいて いかれてる みたい。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"もくひょうは、なくても いいんだよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"ハナは さいて いる だけで、まんてん。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ゆっくり みつけて いけば いいよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ことしは、のんびり さくね。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずの もくひょうは？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ハナの となりに いること。"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"いま、となりに いるよ？"}},
+  {"robo":{"pose":"win"},"fx":["confetti"],"sfx":["tada"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あっ！ もう たっせい しちゃった！"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"じゃあ、ことしは ずっと まんてんだね。"}}
+ ]}

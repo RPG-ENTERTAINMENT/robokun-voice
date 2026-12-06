@@ -1,0 +1,18 @@
+{"id": "ep169", "title": "あけおめが きた", "summary": "別れた人から「あけましておめでとう」が届き、つい返事をしたくなるハナ。ロボしずは「へんじを しないのも、ちゃんとした へんじ」と寄り添う。ロボしずも返事がやめられない…やまびこに三時間ずっと返事をしていた。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ねえ、ロボしず。どう しよう。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"まえの かれから、あけおめって きたの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"まえの かれから？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"へんじ したく なっちゃう。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"やっと わすれかけて いたのに。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"ゆれるのは、ちゃんと すきだった から。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"へんじ しないのも、りっぱな へんじ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナの あたらしい としを まもろう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。そっと とじて おくね。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずも、へんじ しちゃう ほう？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"うん。やめられない あいてが いる。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"えっ、だれ？"}},
+  {"robo":{"pose":"tired"},"fx":["sweat"],"sfx":["wobble"],"cam":"close","focus":"robo","say":{"who":"robo","text":"やまびこ。もう 3じかん へんじ してる。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"それは、もう やすんで いいよ。"}}
+ ]}

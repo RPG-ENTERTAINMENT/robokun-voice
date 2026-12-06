@@ -1,0 +1,18 @@
+{"id": "ep174", "title": "つぎは いうね", "summary": "会議で同僚に自分のアイデアを言われ、黙ってしまったハナ。ロボしずは「だまったのは まけじゃない、つぎの じゅんび」と、言い返す練習に付き合う。張り切って叫んだロボしずの言葉は…やまびこに取られた。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"かいぎで、わたしの アイデアを いわれたの。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"ハナの アイデアを？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"なのに、わたし なにも いえなかった。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"だまってた じぶんが、いちばん くやしい。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"くやしいのは、ハナが がんばった しるし。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"だまったのは まけじゃない。つぎの じゅんび。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"いっしょに いいかた、れんしゅう しよう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"それは わたしの アイデア です。…いえた！"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくも れんしゅう！ おおきな こえで！"}},
+  {"robo":{"pose":"cheer"},"sfx":["boing"],"cam":"wide","say":{"who":"robo","text":"それは ぼくの アイデア です！"}},
+  {"robo":{"pose":"surprise"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あっ、やまびこに とられた！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"それ、ロボしずの こえ だよ。"}},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"robo","text":"つぎは とられる まえに いおうね！"}}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "ep177", "title": "はじめての うた", "summary": "大人になってから歌を習いはじめ、恥ずかしくなるハナ。ロボしずは「はじめた きょうが、いちばん わかい ひ」と背中を押す。ロボしずもダンスを始めたと披露するが…百年練習して、まだ一回とぶだけだった。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ロボしず、わらわないで きいてね。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"わたし、うたを ならい はじめたの。"},"cam":"mid"},
+  {"robo":{"pose":"joy"},"fx":["note"],"sfx":["ding"],"say":{"who":"robo","text":"すてき！ ハナの うた！"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"でも まわりは、わかい こ ばかりで。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"いまさらって、はずかしく なっちゃう。"}},
+  {"robo":{"pose":"smile"},"cam":"mid","focus":"both","say":{"who":"robo","text":"はじめる ゆうき、ちゃんと あったんだね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"はじめた きょうが、いちばん わかい ひ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"へたでも いい。たのしいが いちばん だよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana","note"],"music":"lullaby","say":{"who":"hana","text":"…うん。らら、らー。たのしい！"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくも ダンスを はじめたんだ！"}},
+  {"hana":{"eyes":"happy"},"cam":"mid","focus":"both","say":{"who":"hana","text":"みせて みせて！"}},
+  {"robo":{"pose":"cheer","do":"hop"},"sfx":["boing"],"cam":"wide","say":{"who":"robo","text":"いくよ。…えいっ！"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ひゃくねん れんしゅうして、ここまで。"}},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"いっかい とんだ だけ！ でも すてき！"}}
+ ]}

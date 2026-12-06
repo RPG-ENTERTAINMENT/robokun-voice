@@ -1,0 +1,18 @@
+{"id": "ep178", "title": "まえの ひと", "summary": "彼に前の恋人と比べられて傷つくハナ。ロボしずは「ハナは だれかの かわりじゃない」と寄り添う。ぼくは絶対比べないと胸をはるロボしず…そもそもハナ以外の花を知らなかった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"まえの ひとは、こうだったって いわれたの。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"まえの ひとと、くらべたの？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたし、その ひとに なれないのに。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"わたしじゃ、たりないのかな。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"たりないんじゃ ない。ちがうだけ だよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"ハナは、だれかの かわりじゃ ない。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナの ままを、みて くれる ひとが いいね。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。わたしは、わたしで いい。"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくは ぜったい、くらべたり しないよ！"}},
+  {"robo":{"pose":"love"},"fx":["hearts"],"say":{"who":"robo","text":"ハナが、せかいで いちばんの はな！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"ほかの はな、しってるの？"}},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"…ハナしか しらない。"}},
+  {"robo":{"pose":"shy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"じゃあ、ずっと いちばんだね。"}}
+ ]}

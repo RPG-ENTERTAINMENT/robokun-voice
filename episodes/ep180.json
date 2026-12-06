@@ -1,0 +1,18 @@
+{"id": "ep180", "title": "やさしく なれた", "summary": "一年をふりかえり、自分を責める回数が減ったと気づくハナ。ロボしずは「やさしく なれたのは、すてきな せいちょう」と伝える。ぼくも背がのびたと胸をはるロボしず…頭に雪がつもっただけだった。", "time": "night", "weather": "snow", "music": "night", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしず、ことしも もう すぐ おわりだね。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ふりかえって、きづいた ことが あるの。"},"cam":"mid"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"なに なに？"}},
+  {"hana":{"eyes":"sad"},"music":"calm","cam":"close","focus":"hana","say":{"who":"hana","text":"まえは しっぱいすると、じぶんを せめてた。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ことしは、まあ いっかって いえたの。"}},
+  {"robo":{"pose":"smile"},"cam":"mid","focus":"both","say":{"who":"robo","text":"じぶんを ゆるせる ように なったんだね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"やさしく なれたのは、すてきな せいちょう。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ことしの ハナに、はなまる だよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…ありがとう。らいねんも、やさしく するね。"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくも ことし、せいちょう したよ！"}},
+  {"robo":{"pose":"cheer"},"fx":["ding"],"cam":"close","focus":"robo","say":{"who":"robo","text":"みて！ せが のびたんだ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"それ、あたまに ゆきが つもった だけ。"}},
+  {"robo":{"pose":"surprise"},"fx":["puff"],"sfx":["whoosh_small"],"cam":"close","focus":"robo","say":{"who":"robo","text":"…あっ、ちぢんだ。"}},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ロボしずの まま で、はなまる だよ。"}}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "ep175", "title": "いそがしいって", "summary": "週末になると「忙しい」と言う彼に、待つばかりのハナ。ロボしずは「ハナの しゅうまつも、たいせつな じかん」と寄り添う。ロボしずも週末はいつも忙しい…ハナのとなりで日なたぼっこするのに。", "time": "sunset", "weather": "leaves", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きょうも れんらく ないの。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"しゅうまつは いつも、いそがしいって。"},"cam":"mid"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"まいしゅう、いそがしいの？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたし、まってる ばっかり。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"わたしって、あとまわし なのかな。"}},
+  {"robo":{"pose":"smile"},"cam":"mid","focus":"both","say":{"who":"robo","text":"まつ ことが、できる ハナは やさしいね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.6,"say":{"who":"robo","text":"ハナの しゅうまつも、たいせつな じかん だよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"あいたいって、いって くれる ひとと いよう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。まつの、すこし やすむね。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずは、しゅうまつ なに してるの？"}},
+  {"robo":{"pose":"win"},"fx":["ding"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ぼくも まいしゅう、いそがしいよ！"}},
+  {"hana":{"eyes":"sad"},"cam":"mid","focus":"both","say":{"who":"hana","text":"えっ、なにで？"}},
+  {"robo":{"pose":"love"},"fx":["hearts"],"sfx":["pop"],"say":{"who":"robo","text":"ハナの となりで、ひなたぼっこ！"}},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"それ、へいじつも してるでしょ。"}}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "ep179", "title": "わたしの いっぱい", "summary": "冬の朝、いつも誰かのために動いてきたハナが、初めて自分のためだけに好きな飲みものをいれる。ロボしずは「じぶんの ために いれた いっぱいは、いちばん あったかい」と寄り添う。ロボしずの好きな飲みものは…口をあけて待つ雪だった。", "time": "morning", "weather": "snow", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしず、おはよう。さむいね。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"きょうは、すきな のみものを いれたの。"},"cam":"mid"},
+  {"robo":{"pose":"joy"},"fx":["ding"],"say":{"who":"robo","text":"あったかい あさつゆに、はちみつ？"}},
+  {"hana":{"eyes":"closed"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"いつもは、だれかの ぶん ばかり だった。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"じぶんの ため だけって、いいのかな。"}},
+  {"robo":{"pose":"smile"},"cam":"mid","focus":"both","say":{"who":"robo","text":"いいに きまってるよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"じぶんに いれた いっぱいが、いちばん あったかい。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナも、ハナの たいせつな ひとだよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…ふう。おいしい。からだが ぽかぽか。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずの すきな のみものは？"}},
+  {"robo":{"pose":"win"},"cam":"close","focus":"robo","say":{"who":"robo","text":"ゆき！ くちを あけて まってるの。"}},
+  {"robo":{"pose":"think"},"cam":"wide","focus":"both","say":{"who":"robo","text":"あーん……。まだ こない。"}},
+  {"robo":{"pose":"surprise"},"fx":["shake"],"sfx":["gulp"],"cam":"close","focus":"robo","say":{"who":"robo","text":"はいった！ …つめたーい！"}},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"つぎは あったかいの、わけて あげるね。"}}
+ ]}

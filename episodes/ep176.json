@@ -1,0 +1,19 @@
+{"id": "ep176", "title": "しょうたいじょう", "summary": "友だちの結婚式の招待状が届き、うれしさと複雑さが混ざるハナ。ロボしずは「おいわいする ハナも、もやもやする ハナも、どっちも ほんもの」と寄り添う。すぐ返事を出すと胸をはるロボしずの招待状は…去年の春の式だった。", "time": "morning", "weather": "petals", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしず、しょうたいじょうが きたの。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ともだちの けっこんしき。うれしいの。"},"cam":"mid"},
+  {"robo":{"pose":"joy"},"fx":["ding"],"say":{"who":"robo","text":"おめでたいね！"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"でも、むねの おくが もやもや するの。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"こんな わたし、いじわる かな。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"いじわるな ひとは、なやまないよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","cam":"close","focus":"robo","dur":2.8,"say":{"who":"robo","text":"おいわいも もやもやも、どっちも ほんもの。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナの こころの ペースで いいんだよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。おめでとうって、ちゃんと いえそう。"}},
+  {"robo":{"pose":"win"},"music":"playful","say":{"who":"robo","text":"ぼくも しょうたいじょう、もらったよ！"}},
+  {"hana":{"eyes":"open"},"cam":"mid","focus":"both","say":{"who":"hana","text":"へんじは もう だしたの？"}},
+  {"robo":{"pose":"smile"},"cam":"close","focus":"robo","say":{"who":"robo","text":"これから だすよ。すぐ だす タイプ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"しきは いつ？"}},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"sfx":["oops"],"cam":"close","focus":"robo","say":{"who":"robo","text":"…きょねんの はる だった。"}},
+  {"robo":{"pose":"shy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ふたりで、おめでとうを おくろうね。"}}
+ ]}

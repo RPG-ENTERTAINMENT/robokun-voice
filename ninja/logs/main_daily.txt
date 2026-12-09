@@ -1,1 +1,3 @@
-slot already posted 2026-12-09 0
++ python ninja/engine/render.py ninja/out/ep032.json ninja/out/ninja_2026-12-10_0.mp4
+seconds 29.1
+uploaded 32 lyXzrPlA2w0 {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': '2026-12-10T03:00:00Z'}

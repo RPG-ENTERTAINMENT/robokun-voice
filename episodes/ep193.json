@@ -1,0 +1,18 @@
+{"id": "ep193", "title": "かさかさ ふゆ", "summary": "冬の乾燥で花びらが荒れて自信をなくすハナに、ロボしずは「ふゆを がんばった しるし。かさかさでも ハナは ハナ」と優しく寄り添う。ロボしずは石なので一年中かさかさで、しっとりを知らなかった。", "time": "day", "weather": "snow", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、わたしの はなびら みて。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ふゆで かさかさ。ツヤも ないの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"こんなんじゃ、きれいって おもえない。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"さむい なか、がんばって いる もんね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"かさかさは、ふゆを のりきった しるし。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"ぼくには、いつもの ハナが いちばん。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…ありがとう。すこし あったかい。"},"music":"lullaby"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ひなたで、ゆっくり やすむね。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは かさかさ しない？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくは いしだから、ずっと かさかさ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"ずっと？ しっとりは？"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"しっとりって、おいしい もの かな？"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ふふ。それは しらない ままで いいよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"joy"},"fx":["confetti"],"say":{"who":"robo","text":"うん。かさかさ どうし、なかよし！"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

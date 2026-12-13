@@ -1,0 +1,18 @@
+{"id": "ep194", "title": "のこった ひと", "summary": "いろいろあって人が離れていくなか、のこってくれた人こそ宝物だと気づいたハナ。ロボしずも自分の宝物を数えるが、ハナとどんぐりと…どんぐりもいれてあげた。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、さいきん ひとが へったの。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"はなれて いった ひと、たくさん。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしが わるかったのかな。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ちがうよ。ひとは ながれる もの。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"のこって くれた ひとを、みてごらん。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"その ひとたちが、ほんとうの たからもの。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…ほんとだ。ちゃんと いてくれた。"},"music":"lullaby"},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"say":{"who":"hana","text":"ロボしず、あなたも ね。"}},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくも！ ぼくの たからもの かぞえる！"},"music":"playful"},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"ひとつ、ハナ。ふたつ、どんぐり。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"どんぐりも、いれて くれたの？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"ずっと そばに いて くれた から。"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"say":{"who":"hana","text":"ふふ。それなら わたしも どんぐりに かんしゃ。"}},
+  {"robo":{"pose":"joy"},"fx":["confetti"],"say":{"who":"robo","text":"みっつめは、ふたりの ゆうやけ！"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

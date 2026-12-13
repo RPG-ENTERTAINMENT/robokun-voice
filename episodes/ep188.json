@@ -1,0 +1,18 @@
+{"id": "ep188", "title": "スタンプ だけ", "summary": "メッセージにスタンプしか返してもらえず落ち込むハナに、ロボしずは「ことばの重さは返事の長さで決まらない」と寄り添う。ところがロボしずの返事も毎回スタンプ…自分の顔写真のスタンプだった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あのひとに、メッセージ おくったの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"よんだのに、スタンプ ひとつ だけ。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしの ことば、かるいのかな。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ことばが ないと、さびしいよね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ハナの ことばは、ちゃんと とどいてる。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"おもさは へんじの ながさじゃ ないよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ちょっと らくに なった。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、へんじ どうしてるの？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくは いつも スタンプ だけ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"どんな スタンプ？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"ぼくの かお。じしん さくだよ。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"まいにち おなじ いしの かおだね。"},"cam":"mid","focus":"both"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。いちばん すきな スタンプ。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

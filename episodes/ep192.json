@@ -1,0 +1,18 @@
+{"id": "ep192", "title": "さきに ごめん", "summary": "けんかのたびに自分から謝ってばかりで疲れたハナに、ロボしずは「あやまるのは まけじゃない。でも ぜんぶ せおわなくて いい」と寄り添う。ロボしずは念のため先にごめんねと言うが、まだけんかもしていなかった。", "time": "sunset", "weather": "leaves", "music": "calm", "robo_x": 910, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ロボしず、わたし つかれちゃった。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"けんかの あと、いつも わたしから ごめんね。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ほんとは わたしだけ じゃ ないのに。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"sad"},"say":{"who":"robo","text":"それは、くたびれるね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"あやまるのは、まけじゃ ないよ。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"でも ぜんぶ ひとりで せおわなくて いい。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"ハナの きもちも、おなじだけ たいせつ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…つぎは、あいての ことばも まってみる。"},"music":"lullaby"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくも れんしゅう した！ きいて！"},"music":"playful"},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"ごめんね、ハナ！"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ。まだ けんか してないよ？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"さきに あやまれば、あんしん かなって。"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"say":{"who":"hana","text":"ふふ。それは ずるい くらい やさしい。"}},
+  {"robo":{"pose":"joy"},"fx":["confetti"],"say":{"who":"robo","text":"えへへ。ごめんね、ありがとう！"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

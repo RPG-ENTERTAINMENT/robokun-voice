@@ -1,0 +1,18 @@
+{"id": "ep191", "title": "また みちゃう", "summary": "別れた人のSNSを何度も見てしまうハナに、ロボしずは「みたいのは、まだ すきだった しるし。じぶんを せめないで」と寄り添う。ロボしずが一日百回見てしまうのは…いつも同じ空だった。", "time": "night", "weather": "clear", "music": "night", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、わたし ダメだな。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"わかれた ひとの ようすを、また みちゃった。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"みても くるしいのに、やめられないの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"sad"},"say":{"who":"robo","text":"ダメじゃ ないよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"みたいのは、ちゃんと すきだった しるし。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"だから じぶんを せめなくて いいよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"きょうは ひとつ、がまん してみよう。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ひとつ だけ、やってみる。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずも、つい みちゃう ものある？"},"music":"playful"},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"ある。そら を ひゃっかい みる。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"どうして ひゃっかいも？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"にじが でて ないか、きに なって。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"それで、にじは？"}},
+  {"robo":{"pose":"joy"},"fx":["confetti"],"say":{"who":"robo","text":"ずっと おなじ そら だった！"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "ep190", "title": "はじまりの ひかり", "summary": "新年の朝、「あたらしい わたしに なれるかな」と迷うハナに、ロボしずは「きのうの ハナも きょうの ハナも、ハナ。ひかりだけ あたらしい」と寄り添う。ロボしずの今年初めての出来事は…大きなくしゃみだった。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 930, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ロボしず、あけまして おめでとう。"},"cam":"wide","focus":"both"},
+  {"robo":{"pose":"smile"},"fx":["sparkles"],"say":{"who":"robo","text":"おめでとう、ハナ。ひので きれいだね。"}},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あたらしい ことし、うれしいけど…"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたし、かわれるかな。ふあんなの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"かわらなくて いいよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"きのうの ハナも、きょうの ハナも ハナ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"あたらしいのは、あさの ひかり だけ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…それなら、こわく ない。"},"music":"lullaby"},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"say":{"who":"hana","text":"ことしも、そばに いてね。"}},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"もちろん！ ぼくも あたらしく なったよ。"},"music":"playful"},
+  {"hana":{"eyes":"open"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、どこが？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"ことし はじめての くしゃみ、もう した。"},"cam":"close","focus":"robo"},
+  {"robo":{"pose":"surprise"},"fx":["puff","shake"],"sfx":["whoosh_small"],"say":{"who":"robo","text":"はっくしょん！"},"cam":"mid","focus":"both"},
+  {"hana":{"eyes":"happy"},"fx":["confetti"],"say":{"who":"hana","text":"ふふ。ことしも よろしくね。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

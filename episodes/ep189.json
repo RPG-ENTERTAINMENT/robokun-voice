@@ -1,0 +1,18 @@
+{"id": "ep189", "title": "いもうとが さき", "summary": "妹に先に結婚されて取り残された気持ちのハナに、ロボしずは「さく じゅんばんと、しあわせの おおきさは べつ」と励ます。おめでとうの練習をしすぎたロボしずは、かえるにまでお祝いを言って照れられた。", "time": "day", "weather": "petals", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ロボしず、いもうとが けっこん するの。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"おめでとうって、おもう。ほんとうよ。"},"cam":"mid"},
+  {"robo":{"pose":"smile"},"fx":["ding"],"say":{"who":"robo","text":"うん。ハナは やさしい もん。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"でも わたし、おいて いかれた みたい。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"さきに いかれると、さみしく なるの。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"さみしいのも、ほんとうの きもち だね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"さく じゅんばんと、しあわせは べつ だよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"ハナの ばんは、ハナの とき に くる。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…ありがとう。ちゃんと おいわい するね。"},"music":"lullaby"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくも おめでとうの れんしゅう した！"},"music":"playful"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"どのくらい？"}},
+  {"robo":{"pose":"joy"},"say":{"who":"robo","text":"あさから ずっと。かえるにも いったよ。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"かえるさん、なんて いった？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"joy"},"fx":["confetti"],"say":{"who":"robo","text":"てれて「ケロッ」だって。うれしそう！"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

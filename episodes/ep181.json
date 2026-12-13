@@ -1,0 +1,17 @@
+{"id": "ep181", "title": "こまった ときだけ", "summary": "困った時にだけ連絡してくる人に、ハナは都合のいい存在なのかと悩む。ロボしずは「思い出してくれるだけでなく、大切にしてくれる人を選んでいい」と寄り添う。ロボしず自身は、自分の名前を忘れてもハナのことだけは覚えていた。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あの ひと、こまった ときしか よんで くれないの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ひまな ときは、へんじも こないのに。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"surprise"},"say":{"who":"robo","text":"それって、つごうの いい ひと みたい？"},"fx":["ding"],"cam":"mid","focus":"both"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ハナは、やくに たたなくても いて いいよ。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"おもいだす だけじゃ なくて、だいじに する ひと。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"そういう ひとの そばに いようね。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。わたしも えらんで いいんだね。"}},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"ぼくは ハナを いつも おもいだすよ。"},"music":"playful"},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"あれ？ ぼく、じぶんの なまえが でてこない。"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ロボしず、だよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"love"},"say":{"who":"robo","text":"そうだ！ ハナは なまえも ぼくに くれる！"},"fx":["hearts"],"sfx":["pop"],"cam":"close","focus":"robo"},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","say":{"who":"narr","text":"あなたを だいじに する ひとを えらぼう。"},"cam":"wide","focus":"both","dur":3}
+ ]}

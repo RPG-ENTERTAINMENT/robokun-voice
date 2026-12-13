@@ -1,0 +1,17 @@
+{"id": "ep183", "title": "ゆきの やすみ", "summary": "冬の連休に一緒に過ごす相手がいないハナ。ロボしずは「ひとりの時間も、ちゃんとプレゼント」と寄り添い、雪の粒に名前をつけて遊ぶ。でも最初の一粒に名前をつけた瞬間、手のひらでとけてしまった。", "time": "day", "weather": "snow", "music": "calm", "robo_x": 930, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"みんな、おやすみの よてい が あるんだって。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしだけ、いっしょに いく ひとが いない。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"へん じゃ ない。さみしい は ふつうの きもち。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ひとりの じかんも、ハナへの プレゼント だよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"あったかい ものを のんで、ゆっくり しよう。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ひとりも わるく ないね。"}},
+  {"robo":{"pose":"joy"},"say":{"who":"robo","text":"ねえ、ゆきの つぶに なまえを つけよう。"},"music":"playful","fx":["sparkles"]},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"たのしそう。ひとつめは？"},"sfx":["pop"]},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"この こは、ぷにょ！"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"あっ…ぷにょ、とけちゃった。"},"sfx":["drip"],"cam":"mid","focus":"both"},
+  {"robo":{"pose":"damage"},"say":{"who":"robo","text":"ぷにょー！ ぼくの ぷにょー！"},"fx":["tears"]},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","say":{"who":"narr","text":"やすみは、じぶんを だきしめる ひ でも いい。"},"cam":"wide","focus":"both","dur":3}
+ ]}

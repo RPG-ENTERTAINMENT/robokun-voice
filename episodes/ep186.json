@@ -1,0 +1,18 @@
+{"id": "ep186", "title": "はじめての いや", "summary": "職場で理不尽な頼みを初めて断ったハナ。ロボしずは「断るのは、自分を守る勇気」と励ます。ロボしずも今日しゃっくりに「もう出ないで」と断った…返事は大きな「ひっく」だった。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"きょう、はじめて「できません」って いえたの。"},"cam":"mid"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"でも、いった あとから どきどき してる。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"surprise"},"say":{"who":"robo","text":"すごい！ ことわれたんだ！"},"fx":["ding"],"cam":"mid","focus":"both"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ハナの ぜんぶを ひきうける ひつようは ないよ。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ことわるのは、じぶんを まもる ゆうき だよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ハナ、よく がんばったね。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ちょっと だけ ほこらしい。"}},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"ぼくも きょう、ことわったよ。"},"music":"playful"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"えっ、なにを？"},"sfx":["pop"]},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"しゃっくりに「もう でないで」って。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"どうだった？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"ひっく！ …へんじは そう だった。"},"fx":["sweat"],"sfx":["oops"]},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","say":{"who":"narr","text":"「いや」は、あなたを まもる やさしい ことば。"},"cam":"wide","focus":"both","dur":3}
+ ]}

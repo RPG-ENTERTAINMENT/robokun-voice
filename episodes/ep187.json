@@ -1,0 +1,17 @@
+{"id": "ep187", "title": "ひとことの おかげ", "summary": "落ち込んだ一日に、見知らぬ人の「おつかれさま」というひとことで救われたハナ。ロボしずは「小さなやさしさは、ちゃんと届く」と寄り添う。ロボしずもお礼に声をかけて回ったが、返事をくれたのはきのこだけだった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"きょうは なにも うまく いかなかったの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ずっと なきそう だった。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"「おつかれさま」って。それだけ なのに。"},"fx":["glow_hana"]},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ひとこと で、こころが ほどける ことが あるね。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ちいさな やさしさは、ちゃんと とどくんだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ハナも だれかの ひとことに なって いるよ。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。わたしも こえを かけたい。"}},
+  {"robo":{"pose":"joy"},"say":{"who":"robo","text":"ぼくも、さっき みんなに こえを かけたよ。"},"music":"playful"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"へんじは あった？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"きのこが、へんじ して くれた。たぶん。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"それは かぜの おとだよ。"},"sfx":["boing"],"cam":"mid","focus":"both"},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","say":{"who":"narr","text":"あなたの ひとことも、だれかを すくいます。"},"cam":"wide","focus":"both","dur":3}
+ ]}

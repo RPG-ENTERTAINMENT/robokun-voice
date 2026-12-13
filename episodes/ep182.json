@@ -1,0 +1,17 @@
+{"id": "ep182", "title": "また ドタキャン", "summary": "直前に予定をキャンセルされてしまうハナ。ロボしずは「ことわられても、あなたの時間は大切」と励ます。ロボしずも夕日に約束をすっぽかされた…約束の時間より先に沈んでしまった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ともだちが、また こられないって。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"さっき きたの。もう じゅんび してたのに。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"sad"},"say":{"who":"robo","text":"それは さみしい よね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"おこって いいよ。たのしみに してたんだもん。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ハナの じかんは、ちゃんと たいせつ だよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ことわる ひとが ごめんねを いえば いい。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。きょうは わたしと すごす ね。"}},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"ぼくも ドタキャン された ことが ある。"},"music":"playful"},
+  {"robo":{"pose":"sad"},"say":{"who":"robo","text":"ゆうやけ。いっしょに みる やくそく だったのに。"},"fx":["tears"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ゆうひ、もう しずんじゃった の？"},"sfx":["boing"],"cam":"mid","focus":"both"},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"うん。やくそくの じかんより はやく ねちゃった。"},"fx":["sweat"]},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","say":{"who":"narr","text":"まっていた ぶん、あなたは やさしい ひと。"},"cam":"wide","focus":"both","dur":3}
+ ]}

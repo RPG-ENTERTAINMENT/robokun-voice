@@ -1,0 +1,17 @@
+{"id": "ep184", "title": "じぶんへの ごほうび", "summary": "自分のために少しいいものを買って、罪悪感を抱くハナ。ロボしずは「がんばった自分に使うのは、わるいことじゃない」と励ます。ロボしずも自分へのごほうびにどんぐりを買ったが、味わう前に一秒で食べ終えていた。", "time": "night", "weather": "clear", "music": "calm", "robo_x": 910, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"じぶんに ちょっと いい みつを かったの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"そしたら、わるい ことした きがして。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ハナは いつも がんばって るよ。"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"じぶんを だいじに するのは、わがままじゃ ないよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ごほうびは、よろこんで うけとろう。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ゆっくり あじわって みる。"}},
+  {"robo":{"pose":"joy","carry":"acorn"},"say":{"who":"robo","text":"ぼくも じぶんに どんぐりを かったよ。"},"music":"playful"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"いいね。どう だった？"}},
+  {"robo":{"pose":"shy","carry":"acorn"},"say":{"who":"robo","text":"あじわって たべよう と おもって…。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"うん？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"もう ないんだ。いっしゅん で たべた。"},"fx":["sweat"],"sfx":["munch"]},
+  {"robo":{"pose":"joy"},"hana":{"eyes":"happy"},"fx":["confetti"],"music":"happy","say":{"who":"narr","text":"あなたも、じぶんの ごほうびに ふさわしい。"},"cam":"wide","focus":"both","dur":3}
+ ]}

@@ -1,308 +1,1 @@
-episodes ['ep180', 'ep181']
-+ python scripts/robo_tts.py ep180 ep181
-Loading Text2Semantic weights from GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/s1bert25hz-5kh-longer-epoch=12-step=369668.ckpt
-Loading VITS weights from GPT_SoVITS/pretrained_models/gsv-v2final-pretrained/s2G2333k.pth. <All keys matched successfully>
-Loading BERT weights from GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large
-Loading CNHuBERT weights from GPT_SoVITS/pretrained_models/chinese-hubert-base
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-Downloading: "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz"
-  0%|          | 0/23646843 [00:00<?, ?it/s] 11%|█         | 2.52M/22.6M [00:00<00:00, 26.2MB/s] 90%|█████████ | 20.3M/22.6M [00:00<00:00, 121MB/s] 100%|██████████| 22.6M/22.6M [00:00<00:00, 111MB/s]
-Extracting tar file
-############ Segment Text ############
-Actual Input Target Text:
-なに なに？
-Actual Input Target Text (after sentence segmentation):
-['なに なに？']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 1460.92it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['なに なに？']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:23,  4.64it/s]  0%|          | 5/1500 [00:00<01:25, 17.58it/s]  1%|          | 9/1500 [00:00<01:02, 23.97it/s]  1%|          | 13/1500 [00:00<00:53, 27.64it/s]  1%|          | 17/1500 [00:00<00:49, 29.95it/s]  1%|▏         | 19/1500 [00:00<00:59, 24.70it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-14.796	0.002	0.771	1.114
-robo ep180 2 1.06 score 0.02
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-じぶんを ゆるせる ように なったんだね。
-Actual Input Target Text (after sentence segmentation):
-['じぶんを ゆるせる ように なったんだね。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 779.61it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['じぶんを ゆるせる ように なったんだね。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:57,  4.19it/s]  0%|          | 5/1500 [00:00<01:30, 16.49it/s]  1%|          | 9/1500 [00:00<01:05, 22.91it/s]  1%|          | 13/1500 [00:00<00:55, 26.76it/s]  1%|          | 17/1500 [00:00<00:51, 29.04it/s]  1%|▏         | 21/1500 [00:00<00:49, 30.11it/s]  2%|▏         | 25/1500 [00:00<00:47, 31.25it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.02it/s]  2%|▏         | 33/1500 [00:01<00:45, 32.48it/s]  2%|▏         | 37/1500 [00:01<00:44, 32.76it/s]  3%|▎         | 41/1500 [00:01<00:44, 32.83it/s]  3%|▎         | 45/1500 [00:01<00:44, 32.99it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.11it/s]  4%|▎         | 53/1500 [00:01<00:43, 32.91it/s]  4%|▍         | 57/1500 [00:01<00:44, 32.45it/s]  4%|▍         | 61/1500 [00:02<00:44, 32.58it/s]  4%|▍         | 65/1500 [00:02<00:43, 32.82it/s]  4%|▍         | 66/1500 [00:02<00:48, 29.67it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.227	3.578
-robo ep180 5 2.94 score 0.03
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-やさしく なれたのは、すてきな せいちょう。
-Actual Input Target Text (after sentence segmentation):
-['やさしく なれたのは、すてきな せいちょう。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 706.59it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['やさしく なれたのは、すてきな せいちょう。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:51,  4.27it/s]  0%|          | 5/1500 [00:00<01:29, 16.69it/s]  1%|          | 9/1500 [00:00<01:04, 23.17it/s]  1%|          | 13/1500 [00:00<00:55, 26.89it/s]  1%|          | 17/1500 [00:00<00:50, 29.21it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.39it/s]  2%|▏         | 25/1500 [00:00<00:47, 31.20it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.03it/s]  2%|▏         | 33/1500 [00:01<00:45, 32.50it/s]  2%|▏         | 37/1500 [00:01<00:44, 32.89it/s]  3%|▎         | 41/1500 [00:01<00:44, 33.10it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.31it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.49it/s]  4%|▎         | 53/1500 [00:01<00:43, 33.49it/s]  4%|▍         | 57/1500 [00:01<00:43, 33.47it/s]  4%|▍         | 61/1500 [00:02<00:43, 33.46it/s]  4%|▍         | 63/1500 [00:02<00:48, 29.89it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.110	3.433
-robo ep180 6 2.82 score 0.11
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-ことしの ハナに、はなまる だよ。
-Actual Input Target Text (after sentence segmentation):
-['ことしの ハナに、はなまる だよ。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 816.65it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['ことしの ハナに、はなまる だよ。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<06:02,  4.14it/s]  0%|          | 5/1500 [00:00<01:31, 16.37it/s]  1%|          | 9/1500 [00:00<01:04, 22.98it/s]  1%|          | 13/1500 [00:00<00:55, 26.91it/s]  1%|          | 17/1500 [00:00<00:50, 29.25it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.72it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.85it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.63it/s]  2%|▏         | 33/1500 [00:01<00:44, 32.70it/s]  2%|▏         | 37/1500 [00:01<00:44, 33.16it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.38it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.59it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.73it/s]  4%|▎         | 53/1500 [00:01<00:42, 33.91it/s]  4%|▍         | 57/1500 [00:01<00:42, 34.00it/s]  4%|▍         | 61/1500 [00:02<00:42, 34.03it/s]  4%|▍         | 61/1500 [00:02<00:47, 30.01it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.035	3.417
-robo ep180 7 2.74 score 0.09
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-ぼくも ことし、せいちょう したよ！
-Actual Input Target Text (after sentence segmentation):
-['ぼくも ことし、せいちょう したよ！']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 863.91it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['ぼくも ことし、せいちょう したよ！']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:42,  4.37it/s]  0%|          | 5/1500 [00:00<01:28, 16.88it/s]  1%|          | 9/1500 [00:00<01:04, 23.27it/s]  1%|          | 13/1500 [00:00<00:55, 26.88it/s]  1%|          | 17/1500 [00:00<00:50, 29.22it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.79it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.84it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.60it/s]  2%|▏         | 33/1500 [00:01<00:44, 33.08it/s]  2%|▏         | 37/1500 [00:01<00:43, 33.52it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.89it/s]  3%|▎         | 45/1500 [00:01<00:42, 34.04it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.62it/s]  4%|▎         | 53/1500 [00:01<00:42, 33.75it/s]  4%|▍         | 57/1500 [00:01<00:42, 33.79it/s]  4%|▍         | 58/1500 [00:01<00:48, 29.98it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	1.936	3.193
-robo ep180 9 2.62 score 0.01
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-。みて！ せが のびたんだ！
-Actual Input Target Text (after sentence segmentation):
-['。みて！ せが のびたんだ！']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 940.01it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['。みて！ せが のびたんだ！']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:45,  4.34it/s]  0%|          | 5/1500 [00:00<01:29, 16.66it/s]  1%|          | 9/1500 [00:00<01:04, 23.05it/s]  1%|          | 13/1500 [00:00<00:55, 26.87it/s]  1%|          | 17/1500 [00:00<00:50, 29.41it/s]  1%|▏         | 21/1500 [00:00<00:47, 30.99it/s]  2%|▏         | 25/1500 [00:00<00:46, 32.04it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.68it/s]  2%|▏         | 33/1500 [00:01<00:44, 33.11it/s]  2%|▏         | 37/1500 [00:01<00:44, 32.70it/s]  3%|▎         | 41/1500 [00:01<00:44, 32.88it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.28it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.51it/s]  4%|▎         | 53/1500 [00:01<00:42, 33.80it/s]  4%|▍         | 57/1500 [00:01<00:42, 33.96it/s]  4%|▍         | 61/1500 [00:02<00:42, 33.98it/s]  4%|▍         | 61/1500 [00:02<00:47, 30.04it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.032	0.561
-robo ep180 10 2.74 score 0.38
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-…あっ、ちぢんだ。
-Actual Input Target Text (after sentence segmentation):
-['…あっ、ちぢんだ。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 1213.28it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['…あっ、ちぢんだ。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:16,  4.73it/s]  0%|          | 5/1500 [00:00<01:24, 17.74it/s]  1%|          | 9/1500 [00:00<01:01, 24.06it/s]  1%|          | 13/1500 [00:00<00:53, 27.69it/s]  1%|          | 17/1500 [00:00<00:49, 29.87it/s]  1%|▏         | 21/1500 [00:00<00:47, 31.37it/s]  2%|▏         | 25/1500 [00:00<00:45, 32.44it/s]  2%|▏         | 29/1500 [00:01<00:44, 33.02it/s]  2%|▏         | 33/1500 [00:01<00:43, 33.45it/s]  2%|▏         | 37/1500 [00:01<00:43, 33.79it/s]  3%|▎         | 41/1500 [00:01<00:42, 33.94it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.76it/s]  3%|▎         | 46/1500 [00:01<00:49, 29.58it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.001	1.557	2.540
-Set seed to 7
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-…あっ、ちぢんだ。
-Actual Input Target Text (after sentence segmentation):
-['…あっ、ちぢんだ。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 996.04it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['…あっ、ちぢんだ。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:23,  4.63it/s]  0%|          | 5/1500 [00:00<01:27, 17.18it/s]  1%|          | 9/1500 [00:00<01:03, 23.57it/s]  1%|          | 13/1500 [00:00<00:54, 27.18it/s]  1%|          | 17/1500 [00:00<00:50, 29.41it/s]  1%|▏         | 21/1500 [00:00<00:47, 30.86it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.87it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.39it/s]  2%|▏         | 33/1500 [00:01<00:44, 32.64it/s]  2%|▏         | 37/1500 [00:01<00:44, 32.75it/s]  3%|▎         | 41/1500 [00:01<00:45, 32.42it/s]  3%|▎         | 41/1500 [00:01<00:51, 28.37it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	1.447	2.276
-robo ep180 12 1.94 score 0.32
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-それって、つごうの いい ひと みたい？
-Actual Input Target Text (after sentence segmentation):
-['それって、つごうの いい ひと みたい？']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 759.01it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['それって、つごうの いい ひと みたい？']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:45,  4.33it/s]  0%|          | 5/1500 [00:00<01:31, 16.34it/s]  1%|          | 9/1500 [00:00<01:05, 22.68it/s]  1%|          | 13/1500 [00:00<00:56, 26.45it/s]  1%|          | 17/1500 [00:00<00:51, 28.90it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.51it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.58it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.32it/s]  2%|▏         | 33/1500 [00:01<00:44, 32.85it/s]  2%|▏         | 37/1500 [00:01<00:44, 33.19it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.40it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.50it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.52it/s]  4%|▎         | 53/1500 [00:01<00:42, 33.71it/s]  4%|▍         | 57/1500 [00:01<00:42, 33.74it/s]  4%|▍         | 61/1500 [00:02<00:42, 33.80it/s]  4%|▍         | 65/1500 [00:02<00:42, 34.11it/s]  5%|▍         | 69/1500 [00:02<00:41, 34.44it/s]  5%|▍         | 73/1500 [00:02<00:41, 34.43it/s]  5%|▍         | 73/1500 [00:02<00:46, 30.61it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.387	4.009
-robo ep181 3 3.22 score 0.11
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-ハナは、やくに たたなくても いて いいよ。
-Actual Input Target Text (after sentence segmentation):
-['ハナは、やくに たたなくても いて いいよ。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 745.26it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['ハナは、やくに たたなくても いて いいよ。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:57,  4.19it/s]  0%|          | 5/1500 [00:00<01:30, 16.48it/s]  1%|          | 9/1500 [00:00<01:04, 23.04it/s]  1%|          | 13/1500 [00:00<00:55, 26.65it/s]  1%|          | 17/1500 [00:00<00:51, 28.95it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.41it/s]  2%|▏         | 25/1500 [00:00<00:48, 30.49it/s]  2%|▏         | 29/1500 [00:01<00:46, 31.52it/s]  2%|▏         | 33/1500 [00:01<00:45, 32.24it/s]  2%|▏         | 37/1500 [00:01<00:44, 32.78it/s]  3%|▎         | 41/1500 [00:01<00:44, 33.05it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.09it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.11it/s]  4%|▎         | 53/1500 [00:01<00:43, 33.31it/s]  4%|▍         | 57/1500 [00:01<00:43, 33.45it/s]  4%|▍         | 58/1500 [00:01<00:49, 29.39it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	1.975	0.539
-robo ep181 4 2.62 score 0.17
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-おもいだす だけじゃ なくて、だいじに する ひと。
-Actual Input Target Text (after sentence segmentation):
-['おもいだす だけじゃ なくて、だいじに する ひと。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 678.14it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['おもいだす だけじゃ なくて、だいじに する ひと。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<06:18,  3.96it/s]  0%|          | 5/1500 [00:00<01:33, 15.98it/s]  1%|          | 9/1500 [00:00<01:06, 22.55it/s]  1%|          | 13/1500 [00:00<00:56, 26.49it/s]  1%|          | 17/1500 [00:00<00:51, 28.99it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.71it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.83it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.55it/s]  2%|▏         | 33/1500 [00:01<00:44, 33.00it/s]  2%|▏         | 37/1500 [00:01<00:43, 33.43it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.78it/s]  3%|▎         | 45/1500 [00:01<00:42, 34.05it/s]  3%|▎         | 49/1500 [00:01<00:42, 34.14it/s]  4%|▎         | 53/1500 [00:01<00:42, 34.12it/s]  4%|▍         | 57/1500 [00:01<00:42, 34.15it/s]  4%|▍         | 61/1500 [00:02<00:42, 34.09it/s]  4%|▍         | 65/1500 [00:02<00:42, 34.07it/s]  5%|▍         | 69/1500 [00:02<00:42, 33.40it/s]  5%|▍         | 70/1500 [00:02<00:47, 30.34it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.309	3.840
-robo ep181 5 3.1 score 0.16
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-そういう ひとの そばに いようね。
-Actual Input Target Text (after sentence segmentation):
-['そういう ひとの そばに いようね。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 886.56it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['そういう ひとの そばに いようね。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:33,  4.49it/s]  0%|          | 5/1500 [00:00<01:27, 17.15it/s]  1%|          | 9/1500 [00:00<01:03, 23.60it/s]  1%|          | 13/1500 [00:00<00:54, 27.35it/s]  1%|          | 17/1500 [00:00<00:49, 29.70it/s]  1%|▏         | 21/1500 [00:00<00:47, 31.19it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.58it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.45it/s]  2%|▏         | 33/1500 [00:01<00:44, 33.00it/s]  2%|▏         | 37/1500 [00:01<00:43, 33.40it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.63it/s]  3%|▎         | 45/1500 [00:01<00:42, 33.84it/s]  3%|▎         | 46/1500 [00:01<00:49, 29.26it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	1.574	0.439
-robo ep181 6 2.14 score 0.19
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-ぼくは ハナを いつも おもいだすよ。
-Actual Input Target Text (after sentence segmentation):
-['ぼくは ハナを いつも おもいだすよ。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 902.39it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['ぼくは ハナを いつも おもいだすよ。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<06:08,  4.07it/s]  0%|          | 5/1500 [00:00<01:32, 16.21it/s]  1%|          | 9/1500 [00:00<01:05, 22.67it/s]  1%|          | 13/1500 [00:00<00:56, 26.40it/s]  1%|          | 17/1500 [00:00<00:51, 28.81it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.35it/s]  2%|▏         | 25/1500 [00:00<00:47, 31.33it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.03it/s]  2%|▏         | 33/1500 [00:01<00:45, 32.56it/s]  2%|▏         | 37/1500 [00:01<00:44, 33.08it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.38it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.69it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.56it/s]  3%|▎         | 51/1500 [00:01<00:49, 28.98it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	1.762	2.741
-robo ep181 8 2.34 score 0.16
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-。あれ？ ぼく、じぶんの なまえが でてこない。
-Actual Input Target Text (after sentence segmentation):
-['。あれ？ ぼく、じぶんの なまえが でてこない。']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 693.16it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['。あれ？ ぼく、じぶんの なまえが でてこない。']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:55,  4.22it/s]  0%|          | 5/1500 [00:00<01:30, 16.58it/s]  1%|          | 9/1500 [00:00<01:04, 23.14it/s]  1%|          | 13/1500 [00:00<00:55, 26.85it/s]  1%|          | 17/1500 [00:00<00:50, 29.29it/s]  1%|▏         | 21/1500 [00:00<00:48, 30.71it/s]  2%|▏         | 25/1500 [00:00<00:46, 31.56it/s]  2%|▏         | 29/1500 [00:01<00:45, 32.28it/s]  2%|▏         | 33/1500 [00:01<00:44, 32.91it/s]  2%|▏         | 37/1500 [00:01<00:44, 33.15it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.17it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.21it/s]  3%|▎         | 49/1500 [00:01<00:43, 33.35it/s]  4%|▎         | 53/1500 [00:01<00:43, 33.42it/s]  4%|▍         | 57/1500 [00:01<00:43, 33.39it/s]  4%|▍         | 61/1500 [00:02<00:42, 33.49it/s]  4%|▍         | 65/1500 [00:02<00:43, 33.32it/s]  5%|▍         | 69/1500 [00:02<00:42, 33.35it/s]  5%|▍         | 73/1500 [00:02<00:42, 33.39it/s]  5%|▌         | 77/1500 [00:02<00:42, 33.45it/s]  5%|▌         | 81/1500 [00:02<00:42, 33.50it/s]  6%|▌         | 85/1500 [00:02<00:42, 33.56it/s]  6%|▌         | 89/1500 [00:02<00:42, 33.51it/s]  6%|▌         | 91/1500 [00:02<00:45, 30.91it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.946	5.141
-robo ep181 9 3.94 score 0.2
-Set seed to 42
-朴素推理模式已开启
-Bucket Processing Mode Enabled
-Actual Input Reference Text: ぼくのからだはいしでできているけど、こころはやわらかいよ。
-############ Segment Text ############
-Actual Input Target Text:
-。そうだ！ ハナは なまえも ぼくに くれる！
-Actual Input Target Text (after sentence segmentation):
-['。そうだ！ ハナは なまえも ぼくに くれる！']
-############ Extract Text BERT Features ############
-  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 767.20it/s]
-############ 推理 ############
-Processed text from the frontend (per sentence): ['。そうだ！ ハナは なまえも ぼくに くれる！']
-############ Predict Semantic Token ############
-  0%|          | 0/1500 [00:00<?, ?it/s]  0%|          | 1/1500 [00:00<05:48,  4.30it/s]  0%|          | 5/1500 [00:00<01:28, 16.84it/s]  1%|          | 9/1500 [00:00<01:03, 23.32it/s]  1%|          | 13/1500 [00:00<00:54, 27.18it/s]  1%|          | 17/1500 [00:00<00:49, 29.69it/s]  1%|▏         | 21/1500 [00:00<00:47, 31.22it/s]  2%|▏         | 25/1500 [00:00<00:46, 32.03it/s]  2%|▏         | 29/1500 [00:01<00:44, 32.74it/s]  2%|▏         | 33/1500 [00:01<00:44, 33.18it/s]  2%|▏         | 37/1500 [00:01<00:43, 33.37it/s]  3%|▎         | 41/1500 [00:01<00:43, 33.53it/s]  3%|▎         | 45/1500 [00:01<00:43, 33.67it/s]  3%|▎         | 49/1500 [00:01<00:42, 33.76it/s]  4%|▎         | 53/1500 [00:01<00:42, 33.79it/s]  4%|▍         | 57/1500 [00:01<00:42, 33.83it/s]  4%|▍         | 61/1500 [00:01<00:42, 33.75it/s]  4%|▍         | 65/1500 [00:02<00:42, 33.73it/s]  5%|▍         | 69/1500 [00:02<00:42, 33.63it/s]  5%|▍         | 73/1500 [00:02<00:42, 33.84it/s]  5%|▌         | 76/1500 [00:02<00:46, 30.82it/s]
-############ Synthesize Audio ############
-Parallel Synthesis in Progress...
-0.000	0.002	2.467	4.205
-robo ep181 11 3.34 score 0.06
-+ python eng/tts_vv.py episodes/ep180.json vo/ep180 --vv vv --skip-robo
-WARNING: JPCommonLabel_insert_pause() in jpcommon_label.c: First mora should not be short pause.
-tts ok
-+ python eng/engine_l.py episodes/ep180.json vo/ep180 out/20261217_A_ep180.mp4 --procs 2
-duration 32.52 frames 976
-done out/20261217_A_ep180.mp4
-+ python eng/tts_vv.py episodes/ep181.json vo/ep181 --vv vv --skip-robo
-WARNING: JPCommonLabel_insert_pause() in jpcommon_label.c: First mora should not be short pause.
-tts ok
-+ python eng/engine_l.py episodes/ep181.json vo/ep181 out/20261217_B_ep181.mp4 --procs 2
-duration 33.44 frames 1004
-done out/20261217_B_ep181.mp4
-release not found
-+ gh release create day-20261217 out/20261217_A_ep180.mp4 out/20261217_B_ep181.mp4 out/meta.json --title day-20261217 --notes ep180 / ep181
-https://github.com/RPG-ENTERTAINMENT/robokun-voice/releases/tag/day-20261217
+already made 20261217 {'A': 'ep180', 'B': 'ep181'}

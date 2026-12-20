@@ -1,0 +1,18 @@
+{"id": "ep208", "title": "ちいさな せいちょう", "summary": "今月の小さな成長に気づけずにいるハナに、ロボしずは「昨日より少しだけ、で十分」と寄り添う。ところがロボしずの成長は、風で少し丸くなっただけだった。", "time": "morning", "weather": "leaves", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、こんげつの こと なんだけど。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"わたし、なにも かわらなかった。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"みんな すすんでる のに。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしだけ とまってる みたい。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"そう おもう ひも、あるよね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ハナ、ふゆでも ねっこは のびてるよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"みえない せいちょうも、ちゃんと あるよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。そう おもって みようかな。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、なにか かわった？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼく、すこし まるく なったよ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"それ、せいちょう なの？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"かぜで けずれた だけ かも。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ふふ。それ、せいちょうとは ちがうよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"でも、まるいの わるくない よね。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

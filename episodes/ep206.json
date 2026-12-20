@@ -1,0 +1,18 @@
+{"id": "ep206", "title": "いとこと くらべる", "summary": "母にいとこと比べられるハナに、ロボしずは「花はそれぞれ咲く時期が違う」と寄り添う。ところがロボしずのいとこはぴかぴかの宝石で、ほめ言葉は「しぶい」だった。", "time": "day", "weather": "petals", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きいて ほしいの。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"おかあさんが また いったの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"「いとこの あの こは しっかり してる」"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしは まだ ぜんぜん だめだって。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"くらべられると、むねが ちくっと するね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"はなは、さく ときが ちがうんだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"ハナは ハナの じかんで さけば いいよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ちょっと むねが ゆるんだ。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずにも いとこ いる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"いるよ。ダイヤの ロボ。ぴかぴか！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"ロボしずは なんて いわれるの？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"「しぶいね」って。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"それ、ほめてる の？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"robo","text":"うん、たぶん。ぼくは そう おもってる。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

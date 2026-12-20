@@ -1,0 +1,18 @@
+{"id": "ep204", "title": "いちがつの そら", "summary": "お正月が終わって気持ちが沈むハナに、ロボしずは「静かな日も、ちゃんと暮らしの一部」と寄り添う。ところがロボしずは、ぼくのお正月は二月まで続くと言い張る。", "time": "morning", "weather": "snow", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、おはよう…。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"おやすみが おわっちゃったね。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"まちの ひかりも、きえたの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"なんだか ぽっかり してる。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"わかるよ。しずかに なると さみしいね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"おまつりの あとの そらも、いいよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"しずかな ひも、くらしの ひとつだよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ゆっくり いこうかな。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、さみしく ないの？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくは まだ おしょうがつ だよ。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"まだ？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"こころの なかは、まだ おもち ぷくぷく。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"いつまで おしょうがつ なの？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"robo","text":"にがつ まで。ぼくの きまり！"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

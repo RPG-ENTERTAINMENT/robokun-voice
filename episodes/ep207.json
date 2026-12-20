@@ -1,0 +1,18 @@
+{"id": "ep207", "title": "ひとりぶんの ごはん", "summary": "一人分のご飯を作ってさみしくなるハナに、ロボしずは「ひとりの食卓も、自分をもてなす時間」と寄り添う。ところがロボしずは二人分並べ、もう一人はおかわりの自分だった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きょうの ごはんね…。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ひとり ぶん だけ つくったの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"おおきな おさらが ひろく みえて。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"なんだか さみしく なっちゃった。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ひとりの ばんごはん、しずかだよね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"じぶんを もてなす ひと、すてきだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"すきな おさらを つかって いいんだよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…そっか。ていねいに たべて みる。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、ひとりの とき どうしてる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくは ふたりぶん ならべるよ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、だれか くるの？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"もう ひとりは、おかわりの ぼく。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"じぶんと たべるのね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"robo","text":"うん。いつも おいしい って いって くれる。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

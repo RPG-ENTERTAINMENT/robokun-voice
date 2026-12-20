@@ -1,0 +1,18 @@
+{"id": "ep205", "title": "やめたい けど", "summary": "辞めたいのに周りの目が怖いハナに、ロボしずは「やめても、ハナはハナ」と寄り添う。ところがロボしずが一人しりとりをやめた時、文句を言ったのは自分だけだった。", "time": "night", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、ないしょの はなし。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"もう やめたい ことが あるの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"でも、やめたら なんて いわれるか…。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わがままって おもわれそうで。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"みんなの めが こわいんだね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"やめても、ハナは ハナ だよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"つづけるのも、やめるのも ゆうき だよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。すこし かんがえて みる。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、やめた こと ある？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"あるよ。ひとり しりとり やめた。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"だれか なにか いった？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"ぼくが「えー」って いった。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ひとりで？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"robo","text":"うん。じぶんで いって、じぶんで なっとく。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

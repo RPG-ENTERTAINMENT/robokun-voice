@@ -1,0 +1,18 @@
+{"id": "ep202", "title": "はなしを きいて", "summary": "家族の集まりで意見を流されるハナに、ロボしずは「小さな声でも、ちゃんと意味がある」と寄り添う。ところがロボしずの提案は、雲に話したら最後まで聞かず流れていった。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"おやすみの あつまりで ね。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"いけんを いったの。でも みんな スルー。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしの はなし、いらないのかな。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"こえが ちいさいと、のまれちゃうよね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ハナの ことばは、ちゃんと たねに なるよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"すぐ めが でなくても、そこに あるよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。いって よかった かも。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、いけん とおる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼく、くもに ていあん したよ！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"どんな ていあん？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"「みんなで ひなたぼっこ しよう」って。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"くもは なんて いったの？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"robo","text":"さいごまで きかずに ながれてった。ふふ。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

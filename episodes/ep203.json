@@ -1,0 +1,18 @@
+{"id": "ep203", "title": "みんなに やさしい", "summary": "誰にでも優しい好きな人に悩むハナに、ロボしずは「やさしさの数と、気持ちの深さは別」と寄り添う。ところがロボしずは、おひさまは自分だけを照らしていると信じている。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、ちょっと いい？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"すきな ひとが いるの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"その ひと、だれにでも やさしいの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしだけじゃ ないって おもうと…。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"つらいよね。とくべつが ほしいよね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"でも ハナは ちゃんと みてる ひとだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"やさしさに きづく ハナも、すてきだよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…そっか。すこし きもちが かるいな。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、そんな ひと いる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"いるよ！ まいあさ あたたかい ひと！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"えっ、だれ？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"おひさま。ぼくだけ てらしてる。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"みんなに てらしてる と おもうよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"smile"},"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。しあわせな かんちがい だね。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

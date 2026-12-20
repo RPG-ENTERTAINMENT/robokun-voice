@@ -1,0 +1,18 @@
+{"id": "ep199", "title": "やすんで ごめん", "summary": "お休みの日にゆっくりすると、罪悪感を持ってしまうハナ。ロボしずは「やすむのも、あしたの ための おしごと」と励ます。ところが休日を満喫中のはずのロボしずは、一生けんめい休んでいて全然休めていなかった。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。わたし だめかも。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"おやすみの ひに、ずっと ごろごろ した。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"ごろごろ？"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"みんな がんばってるのに、わるい きが して。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"やすむ ことが、こわいの。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"やすむ ことも、おしごとだよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"あしたの ハナを、まもる じかんなんだ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"なにも しない ひが あって いいんだよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ごめんって おもわなくて いいんだね。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、おやすみの ひ なにしてる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"きょうは いっしょうけんめい やすんでる！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"いっしょうけんめい？"}},
+  {"robo":{"pose":"cheer"},"fx":["sweat"],"say":{"who":"robo","text":"うでを ぐるぐる して、やすんでる！"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。それは ぜんぜん やすめて ないよ。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "ep197", "title": "けんかの あと", "summary": "大げんかの夜、あの人からの連絡を待ち続けるハナ。ロボしずは「まつ じかんは、すきの おもさ」と寄り添い、雪の粒を数えて待とうと提案する。ところが数えるたびに雪がとけて、何度やっても零にもどった。", "time": "night", "weather": "snow", "music": "night", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、まだ おきてる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あの ひとと、けんか しちゃったの。"},"cam":"mid"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ごめんって、まだ きて ないの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ずっと へんじ まってるの。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"まってる じかんは、ながいね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"まつのは、それだけ すきって ことだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"こないなら、あした ハナから いっても いいよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。すこし、こころが あったかい。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"まってる あいだ、なにを したら いい？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ゆきを かぞえよう。ぼくが やるよ！"}},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"sfx":["oops"],"say":{"who":"robo","text":"ひとつ、ふたつ、みっつ…あっ、とけた。"},"cam":"close","focus":"robo"},
+  {"robo":{"pose":"sad"},"sfx":["drip"],"say":{"who":"robo","text":"もういちど。ひとつ、ふたつ…とけた。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"ぜんぜん すすんで ないね。"},"cam":"mid","focus":"both"},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"say":{"who":"hana","text":"でも ロボしずが いて、さみしく ない。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

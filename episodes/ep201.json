@@ -1,0 +1,18 @@
+{"id": "ep201", "title": "ほしに ねがい", "summary": "雪の夜に流れ星を見つけたハナ。ロボしずは「ねがいは、ことばに すると まもって くれる」と励まし、三回唱えようとする。ところが「ハナ、ハナ、ハナ」と叫んだだけで、願いごと自体を言い忘れていた。", "time": "night", "weather": "snow", "music": "night", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしず、うえを みて！"},"cam":"wide","focus":"both"},
+  {"robo":{"pose":"surprise"},"fx":["ding","sparkles"],"say":{"who":"robo","text":"あっ、ながれぼし！"},"cam":"mid"},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"ゆきの よるに、めずらしいね。"},"cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねがいごと、したいけど こわいの。"},"music":"sad"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"かなわなかったら、がっかり しそうで。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"かなうか より、ねがえた ことが たからものだよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ねがいは、ハナの こころの ほしだから。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ねがって みる。"},"music":"lullaby","cam":"mid","focus":"both"},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"ねがいは さんかい いうと かなうよ！"},"music":"playful"},
+  {"robo":{"pose":"cheer"},"sfx":["boing"],"say":{"who":"robo","text":"ぼくが やる！ はやく はやく はやく！"}},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ハナ、ハナ、ハナ！ …いえた！"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"ロボしず、ねがいごとは？"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"say":{"who":"robo","text":"あっ。なまえ いっただけ だった。"}},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。それが ぜんぶ ねがいごとに なってるよ。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

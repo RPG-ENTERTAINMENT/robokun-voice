@@ -1,0 +1,18 @@
+{"id": "ep196", "title": "まねっこ さん", "summary": "なにをしても友だちにまねされて困るハナ。ロボしずは「まねされるのは、ハナが すてきな しょうこ」と励ます。ところがロボしずをまねするのは、ずっとついてくる自分のかげだった。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、ちょっと きいて。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"ともだちが、わたしの まねを するの。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"まねを？"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"おなじ ふく、おなじ おみせ、おなじ こと。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたしの もの、とられた きがして。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"もやもや するよね。いやだって いって いいよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"まねされるのは、ハナが すてきな あかし。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"でも ハナの いちばんは ハナだけの もの。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。わたしは わたしの ままで いいよね。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずも、まねされること ある？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"あるよ。まいにち ずっと！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"だれが？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"ぼくの かげ。ぼくが うごくと うごく。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。それは まねじゃ なくて ともだち だよ。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

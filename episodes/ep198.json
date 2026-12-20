@@ -1,0 +1,18 @@
+{"id": "ep198", "title": "えらびすぎ", "summary": "「えらびすぎだから、ひとりなんだよ」と言われて傷つくハナ。ロボしずは「たいせつに えらぶのは わるいことじゃない」と励ます。ところがロボしずがどんぐりを選ぶのに三時間かけた結果は、最初に見た一個だった。", "time": "day", "weather": "leaves", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ねえ、ロボしず。いわれちゃった。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"えらびすぎ だから ひとりなんだよって。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"えっ。そんな こと いわれたの？"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"だれでも いいわけ じゃ ないのに。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたし、わがままなのかな。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"だいじに えらぶ ひとは、やさしい ひとだよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"だれでも いい より、ぜったい いいよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"ハナの すきを、ハナが まもって いいんだ。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。ゆっくり えらんで いいよね。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、えらぶの はやい？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"say":{"who":"robo","text":"ぼくは おそい。どんぐり さんじかん！"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"さんじかん？ どれに したの？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"さいしょに みた やつ。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。それなら はじめから きまってたね。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

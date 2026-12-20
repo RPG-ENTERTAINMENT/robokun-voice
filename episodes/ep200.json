@@ -1,0 +1,18 @@
+{"id": "ep200", "title": "ちいさな うそ", "summary": "彼が小さなうそをついたと知って、モヤモヤするハナ。ロボしずは「ちいさくても、かなしいのは ほんとうだよ」と寄り添う。ところが「ぼくはうそをつかない」と言ったロボしずの口には、どんぐりがいっぱいだった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あの ひとが、ちいさな うそを ついてたの。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"うそ？"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"たいした ことじゃ ないんだけど。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"もやもや して、きえないの。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ちいさくても、かなしいのは ほんとうだね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"もやもやは、ハナの こころの こたえだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"おこらないで、ききたい ことを きいてみよう。"},"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"say":{"who":"hana","text":"…うん。やさしく きいて みる。"},"music":"lullaby"},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、うそ つく こと ある？"},"music":"playful"},
+  {"robo":{"pose":"win"},"fx":["ding"],"sfx":["munch"],"say":{"who":"robo","text":"ぼくは うそ つかないよ。もぐもぐ。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"ロボしず、なにか たべてる？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"say":{"who":"robo","text":"たべてない！ これは ほっぺの かざり！"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"say":{"who":"hana","text":"ふふ。どんぐりの かざり、にあってるよ。"},"music":"happy","cam":"wide","focus":"both","dur":3}
+ ]}

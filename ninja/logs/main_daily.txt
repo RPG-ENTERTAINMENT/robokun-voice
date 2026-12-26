@@ -1,1 +1,27 @@
-slot already posted 2026-12-25 0
++ python ninja/engine/render.py ninja/out/ep048.json ninja/out/ninja_2026-12-26_0.mp4
+Traceback (most recent call last):
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/engine/render.py", line 666, in <module>
+    print('seconds', render(ep, sys.argv[2]))
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/engine/render.py", line 403, in render
+    bg = static_bg(FONT_T).convert('RGBA')
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/engine/bg.py", line 48, in static_bg
+    f = ImageFont.truetype(font_path, 74)
+  File "/home/runner/venv/lib/python3.10/site-packages/PIL/ImageFont.py", line 834, in truetype
+    return freetype(font)
+  File "/home/runner/venv/lib/python3.10/site-packages/PIL/ImageFont.py", line 831, in freetype
+    return FreeTypeFont(font, size, index, encoding, layout_engine)
+  File "/home/runner/venv/lib/python3.10/site-packages/PIL/ImageFont.py", line 257, in __init__
+    self.font = core.getfont(
+OSError: cannot open resource
+Traceback (most recent call last):
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/main.py", line 96, in <module>
+    if cmd == 'daily': daily()
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/main.py", line 83, in daily
+    ep = build(n, path); vid = upload(yt, path, ep, when)
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/main.py", line 20, in build
+    sh('python', f'{D}/engine/render.py', p, out)
+  File "/home/runner/work/robokun-voice/robokun-voice/ninja/main.py", line 14, in sh
+    def sh(*a, **k): print('+', ' '.join(a), flush=True); return subprocess.run(a, check=True, **k)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '('python', 'ninja/engine/render.py', 'ninja/out/ep048.json', 'ninja/out/ninja_2026-12-26_0.mp4')' returned non-zero exit status 1.

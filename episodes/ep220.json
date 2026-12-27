@@ -1,0 +1,19 @@
+{"id": "ep220", "title": "また かれちゃう", "summary": "育てる植物がまた枯れてしまい落ち込むハナに、ロボしずは「そだてたい きもちは、もう そだってる」と寄り添う。ところがロボしずは、きのう植えた石が育たないと心配していた。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ロボしず、また かれちゃったの。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"かった はっぱ、みんな ダメに なるの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"みんな？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたし、そだてる のが へたなんだ。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"かなしかったね。ちゃんと せわ した のに。"}},
+  {"robo":{"pose":"closed"},"music":"magic","dur":2.6,"cam":"close","focus":"robo","say":{"who":"robo","text":"そだてたい きもちは、もう そだってるよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"つぎは いっしょに やろう。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。もういちど だけ、やって みる。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずは、そだてるの とくい？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ぼくも きのう、いしを うめたよ。"}},
+  {"hana":{"eyes":"happy"},"cam":"mid","focus":"both","say":{"who":"hana","text":"いしを？ どうして？"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"おおきい いしに なるかなって。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"いしは そだたないよ…。"}},
+  {"robo":{"pose":"surprise"},"fx":["sweat"],"sfx":["oops"],"say":{"who":"robo","text":"えっ。ぼく まいにち みずを あげてた。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":2.2,"say":{"who":"narr","text":"せわした あなたは すてきです。"}}
+ ]}

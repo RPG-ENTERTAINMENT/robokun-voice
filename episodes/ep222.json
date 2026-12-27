@@ -1,0 +1,19 @@
+{"id": "ep222", "title": "すきな ところ", "summary": "自分のいやなところばかり浮かぶハナに、ロボしずは「すきな ところ ひとつから かいてみよう」と提案する。ところがロボしずが書けた好きな所は「かたい」だけで、リストは「かたい」ばかりだった。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"わたし、いやな ところ ばっかり。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"すきな ところなんて、ひとつも ないよ。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"ひとつも？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"かんがえても、でて こないの。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"じゃあ、リストを つくろう。"}},
+  {"robo":{"pose":"closed"},"music":"magic","dur":2.6,"cam":"close","focus":"robo","say":{"who":"robo","text":"ちいさな ことで いいよ。ひとつ から。"}},
+  {"hana":{"eyes":"open"},"cam":"mid","focus":"both","say":{"who":"hana","text":"…まいにち、ちゃんと さくところ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"say":{"who":"robo","text":"いいね！ それ、ぼくも すき。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…ふたつめ、できそう。ありがとう。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずの すきな ところは？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ぼくは、かたい ところ。"}},
+  {"hana":{"eyes":"happy"},"cam":"mid","focus":"both","say":{"who":"hana","text":"ほかには？"}},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"かたい。あと、すごく かたい。"}},
+  {"hana":{"eyes":"happy"},"sfx":["pop"],"say":{"who":"hana","text":"ぜんぶ かたいね。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":2.2,"say":{"who":"narr","text":"すきな ところは、ひとつ から ふえて いきます。"}}
+ ]}

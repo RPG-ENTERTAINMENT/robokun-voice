@@ -1,0 +1,18 @@
+{"id": "ep221", "title": "ひみつの どりょく", "summary": "ひそかに頑張ったことをほめられて、複雑な気持ちになるハナに、ロボしずは「みえない がんばりも、ちゃんと ある」と寄り添う。ところがロボしずのひみつの練習は、ハナにぜんぶ見られていた。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ロボしず、きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"きょう、すごいねって ほめられたの。"}},
+  {"robo":{"pose":"joy"},"fx":["sparkles"],"say":{"who":"robo","text":"よかった じゃない！"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"でも、ほんとは ひみつで がんばって たの。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"なんだか、さびしかったね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","dur":2.6,"cam":"close","focus":"robo","say":{"who":"robo","text":"みえない がんばりも、ちゃんと あるよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ぼくは しってる。ハナは がんばりやさん。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…しって くれて いるだけで うれしい。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずにも、ひみつの れんしゅう ある？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"あるよ。かっこいい ポーズ。だれも しらない。"}},
+  {"hana":{"eyes":"happy"},"cam":"mid","focus":"both","say":{"who":"hana","text":"まいあさ、いけの まえで してる やつ？"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"sfx":["oops"],"say":{"who":"robo","text":"えっ！ みてたの？"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"sfx":["pop"],"say":{"who":"hana","text":"うん。ずっと。かっこよかったよ。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":2.2,"say":{"who":"narr","text":"だれも しらない どりょくも、あなたの ちからです。"}}
+ ]}

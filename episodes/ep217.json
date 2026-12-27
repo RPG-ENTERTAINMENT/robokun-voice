@@ -1,0 +1,18 @@
+{"id": "ep217", "title": "びんかん すぎる？", "summary": "「敏感すぎる」と言われて傷ついたハナに、ロボしずは「かんじやすいのは、やさしさの せんさー」と寄り添う。ところがロボしず自身は鈍感で、ずっと雨に降られていたのに気づいていなかった。", "time": "day", "weather": "rain", "music": "rainy", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ロボしず、わたし おかしいのかな。"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"あのひとに、びんかん すぎるって いわれたの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"びんかん すぎる？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"ちいさな ことで、きずついちゃうの。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"きずつくのは、ちゃんと かんじてる からだよ。"}},
+  {"robo":{"pose":"closed"},"music":"magic","dur":2.6,"cam":"close","focus":"robo","say":{"who":"robo","text":"かんじやすいのは、やさしさの せんさー。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"それは ハナの いいところ だよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…そう おもって いいのかな。ありがとう。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずは、にぶいって いわれない？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"いわれる。ぼく、ぜんぜん きづかない。"}},
+  {"hana":{"eyes":"happy"},"cam":"mid","focus":"both","say":{"who":"hana","text":"ふふ。ロボしず、あめ ふってるよ。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"sfx":["oops"],"say":{"who":"robo","text":"えっ！ いつから？"}},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"さっきから、ずっと だよ。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":2.2,"say":{"who":"narr","text":"かんじる こころは、やさしい あかし です。"}}
+ ]}

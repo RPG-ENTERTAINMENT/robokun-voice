@@ -1,0 +1,19 @@
+{"id": "ep218", "title": "おくる まえ", "summary": "長い長いメッセージを送る前にためらうハナに、ロボしずは「ゆうきは おす まえの ひとやすみ」と寄り添う。ところがロボしずが何度も書き直して送ったのは、たった一文字の「あ」だった。", "time": "night", "weather": "clear", "music": "night", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ロボしず、ちょっと いい？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"あのひとに、ながい メッセージ かいたの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"ながい の？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"でも、おくる ボタンが おせないの。"}},
+  {"say":{"who":"hana","text":"おもいって おもわれたら、どうしよう。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"ながく なるのは、たくさん おもってる からだね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","dur":2.6,"cam":"close","focus":"robo","say":{"who":"robo","text":"ゆうきは、おす まえの ひとやすみ だよ。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"きもちは、ちゃんと ことばに なってる。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…ひとやすみして、おして みる。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずも おもい メッセージ おくった？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"かいたよ。ぜんぶ けして、のこったのは これ。"}},
+  {"hana":{"eyes":"happy"},"cam":"mid","focus":"both","say":{"who":"hana","text":"なんて おくったの？"}},
+  {"robo":{"pose":"smile"},"sfx":["pop"],"say":{"who":"robo","text":"「あ」。"}},
+  {"robo":{"pose":"trouble"},"fx":["sweat"],"say":{"who":"robo","text":"「ありがとう」の つもり だった。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":2.2,"say":{"who":"narr","text":"おくる ゆうきは、きもちの いちぶ です。"}}
+ ]}

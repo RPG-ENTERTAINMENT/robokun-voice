@@ -1,0 +1,19 @@
+{"id": "ep216", "title": "かりられた ひらめき", "summary": "友だちに自分のアイデアを使われて落ち込むハナに、ロボしずは「ひらめきは、うまれた ひを おぼえてる」と寄り添う。ところがロボしずのアイデアは「ねる」だけで、だれにも真似できなかった。", "time": "sunset", "weather": "clear", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x": 1200, "bloom": 1, "droop": 1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"cam":"wide","focus":"both","say":{"who":"hana","text":"ロボしず、きいて くれる？"}},
+  {"hana":{"eyes":"closed"},"cam":"mid","say":{"who":"hana","text":"ともだちに、わたしの アイデア つかわれたの。"}},
+  {"robo":{"pose":"surprise"},"fx":["ding"],"say":{"who":"robo","text":"つかわれた？"}},
+  {"hana":{"eyes":"sad"},"music":"sad","cam":"close","focus":"hana","say":{"who":"hana","text":"わたしが さきに かんがえたのに。"}},
+  {"say":{"who":"hana","text":"なにも いえなかった。"}},
+  {"robo":{"pose":"think"},"cam":"mid","focus":"both","say":{"who":"robo","text":"くやしいし、かなしいよね。"}},
+  {"robo":{"pose":"closed"},"music":"magic","dur":2.6,"cam":"close","focus":"robo","say":{"who":"robo","text":"ひらめきは、うまれた ひを おぼえてる。"}},
+  {"robo":{"pose":"cheer"},"fx":["sparkles"],"cam":"mid","focus":"both","say":{"who":"robo","text":"ハナの いろは、ハナにしか だせないよ。"}},
+  {"hana":{"eyes":"happy","droop":0},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。わたしの いろ、まだ あるね。"}},
+  {"hana":{"eyes":"open"},"music":"playful","say":{"who":"hana","text":"ロボしずは、アイデア かりられた こと ある？"}},
+  {"robo":{"pose":"shy"},"fx":["sweat"],"cam":"close","focus":"robo","say":{"who":"robo","text":"ぼくの アイデアは、ひとつ だけ。"}},
+  {"hana":{"eyes":"happy"},"fx":["hearts"],"sfx":["pop"],"cam":"mid","focus":"both","say":{"who":"hana","text":"どんな アイデア？"}},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"「ねる」。"}},
+  {"robo":{"pose":"joy"},"sfx":["yawn_zz"],"say":{"who":"robo","text":"まねできないよ。ぼくが いちばん ねる。"}},
+  {"hana":{"eyes":"happy"},"robo":{"pose":"joy"},"fx":["confetti"],"music":"happy","cam":"wide","focus":"both","dur":2.2,"say":{"who":"narr","text":"ひらめきは、あなたの たからもの です。"}}
+ ]}

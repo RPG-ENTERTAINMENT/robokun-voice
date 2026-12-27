@@ -1,0 +1,18 @@
+{"id": "ep211", "title": "ここは せまい", "summary": "今の仕事を卒業したい気持ちと不安の間で揺れるハナに、ロボしずは「ちいさく なった くつは、せいちょうの しるし」と励ます。ところがロボしずが一番きついのは、足ではなく帽子だった。", "time": "sunset", "weather": "leaves", "music": "calm", "robo_x": 900, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、いま いいかな。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"いまの しごと、もう せまい きがするの。"},"cam":"mid"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"せまい？"},"fx":["ding"]},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"おぼえる ことは もう ないの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"でも、やめるのも こわくて。"}},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"なれた ばしょは、あんしん だもんね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ちいさく なった くつは、せいちょうの しるし。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"つぎの ばしょは、ひろい はずだよ。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。すこし ずつ さがして みる。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、きついもの ある？"},"music":"playful"},
+  {"robo":{"pose":"trouble"},"say":{"who":"robo","text":"あるよ。いちばん きついのは…"},"fx":["sweat"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"くつ？ ふく？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"ぼうし。さいきん きつく なってきた。"},"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"ふふ。あたまが せいちょう したのね。"}}
+ ]}

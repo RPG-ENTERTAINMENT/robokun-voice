@@ -1,0 +1,18 @@
+{"id": "ep212", "title": "グループの すみ", "summary": "グループのトークで話題に入れず、既読だけ増えて寂しいハナに、ロボしずは「しゃべれない ひも、そこに いて いいんだよ」と寄り添う。ところがロボしずが参加しているグループは、自分ひとりだけのグループだった。", "time": "night", "weather": "clear", "music": "night", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"みんなの グループで、わたしだけ はいれないの。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"say":{"who":"robo","text":"はいれない？"},"fx":["ding"]},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"はなしが はやくて、ついて いけなくて。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"きづくと、わたしだけ だまってる。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"すみっこは、さびしいよね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"しゃべれない ひも、そこに いて いいんだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ハナが いるだけで、ばしょは あたたかい。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ひとこと だけ、かいて みる。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずも、グループ はいってる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"はいってる！ なまえは ロボしず ぐみ！"},"fx":["ding"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"なんにん いるの？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"ぼく ひとり。まいにち もりあがる！"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"じゃあ わたしも、はいって いい？"}}
+ ]}

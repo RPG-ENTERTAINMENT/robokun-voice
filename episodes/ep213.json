@@ -1,0 +1,18 @@
+{"id": "ep213", "title": "あのひとの いま", "summary": "元恋人が今は幸せだと聞いて胸がざわつくハナに、ロボしずは「あのひとの しあわせと、ハナの しあわせは べつ」と寄り添う。ところがロボしずは、自分の幸せを聞かれて「おやつ」と即答した。", "time": "sunset", "weather": "petals", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、ちょっと いい？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あのひと、いま しあわせ なんだって。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"say":{"who":"robo","text":"そうなんだ…。"},"fx":["ding"]},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"よかったって おもう はずなのに。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"むねが ちくっと する。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ちくっと するのは、へんじゃ ないよ。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"あのひとの しあわせと、ハナのは べつ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ハナの しあわせは、これから そだつよ。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。わたしの しあわせ、さがす。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずの しあわせは なあに？"},"music":"playful"},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"おやつ！ ……と、ハナ。"},"fx":["ding"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"おやつが さきなの？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"だって、おやつは にげないから。"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"わたしも にげないよ。ずっと ここ。"}}
+ ]}

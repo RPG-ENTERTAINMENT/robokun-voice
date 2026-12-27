@@ -1,0 +1,18 @@
+{"id": "ep210", "title": "おかあさん じゃない", "summary": "彼にお母さん扱いされて疲れるハナに、ロボしずは「ハナは ひとりの ひと。おかあさんの おしごとは してない」と寄り添う。ところがロボしずは毎朝ハナに「おはよう、おかあさん」と挨拶していた。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、ちょっと きいて。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あのひとが、わたしを おかあさんって よぶの。"},"cam":"mid"},
+  {"robo":{"pose":"surprise"},"say":{"who":"robo","text":"おかあさん？"},"fx":["ding"]},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ぜんぶ わたしが やるのが あたりまえなの。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"すき なのに、つかれちゃった。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"ずっと がんばって きたんだね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ハナは ひとりの ひと。おかあさんじゃ ないよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.8},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"たすけて って いって いいんだよ。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ちゃんと おねがい してみる。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、だれかに あまえてる？"},"music":"playful"},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"ぼくは まいあさ ハナに あまえてる！"},"fx":["ding"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"えっ、どうやって？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"おはよう、おかあさん って いってる。"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"いいよ。ロボしずの おかあさんも やる。"}}
+ ]}

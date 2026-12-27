@@ -1,0 +1,18 @@
+{"id": "ep215", "title": "うめの つぼみ", "summary": "冬の終わりに最初の梅が咲いたのを見て、自分も何か始めたいと思うハナ。ロボしずは「はじまりは、ちいさい ほうが つづくよ」と応援する。ところがロボしずの新しい一歩は、早起きをして自分のあくびを数えることだった。", "time": "morning", "weather": "petals", "music": "calm", "robo_x": 920, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしず、みて。うめが ひとつ さいたよ。"},"cam":"wide","focus":"both"},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"ほんとだ。ちいさくて、きれいだね。"},"fx":["sparkles"],"cam":"mid"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"わたしも、なにか はじめたいの。"}},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"でも、もう おそいかなって。"},"music":"sad","cam":"close","focus":"hana"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"うめは、いちばん さむい ときに さくよ。"},"cam":"mid","focus":"both"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"さむい ときに？"}},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"はじまりは、ちいさい ほうが つづくよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"ひとつ さいたら、もう はるは はじまってる。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。まず、まいにち ひとこと にっき。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、なにを はじめるの？"},"music":"playful"},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"はやおき して、あくびを かぞえる！"},"fx":["ding"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"あくび、なんかい でた？"},"sfx":["pop"]},
+  {"robo":{"pose":"tired"},"say":{"who":"robo","text":"もう さんびゃっかい。ねむい…。"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"それは、はじめて よかったね。ふふ。"}}
+ ]}

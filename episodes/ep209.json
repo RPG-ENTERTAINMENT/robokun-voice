@@ -1,0 +1,18 @@
+{"id": "ep209", "title": "チョコ わたしたい", "summary": "バレンタインにチョコを渡したいのに怖くて動けないハナに、ロボしずは「こわいのは、ほんきの しるし」と寄り添う。ところがロボしずが用意したチョコは、自分で全部食べてしまった後だった。", "time": "day", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、あのね。もうすぐ バレンタイン。"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"あのひとに、チョコ わたしたいの。"},"cam":"mid"},
+  {"robo":{"pose":"joy"},"say":{"who":"robo","text":"わあ、すてきだね！"},"fx":["ding"]},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"でも、こわくて いえなさそう。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"いらないって いわれたら どうしよう。"}},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"どきどき するんだね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"こわいのは、ほんきの しるしだよ。"},"music":"magic","cam":"close","focus":"robo","dur":2.6},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"チョコは きもちの おてがみ だよ。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。ちいさく わたして みる。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、チョコ じゅんび した？"},"music":"playful"},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"もちろん！ かんぺき だよ！"},"fx":["ding"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"わあ、どこに あるの？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"あまくて、おいしかった…ぜんぶ。"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"じぶんに あげたんだね。すてき。"}}
+ ]}

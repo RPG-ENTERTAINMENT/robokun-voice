@@ -1,0 +1,18 @@
+{"id": "ep214", "title": "ふくが きつい", "summary": "お気に入りの服が前のように合わなくなって落ち込むハナに、ロボしずは「ふくが かわったんじゃなくて、ハナが ここまで きたんだよ」と優しく励ます。ところがロボしずの服は、いつも同じ一枚だけだった。", "time": "morning", "weather": "clear", "music": "calm", "robo_x": 940, "robo_pose": "idle",
+ "hana":{"x":1200,"bloom":1,"droop":1},
+ "beats":[
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"ロボしず、きいて くれる？"},"cam":"wide","focus":"both"},
+  {"hana":{"eyes":"closed"},"say":{"who":"hana","text":"すきな ふくが、まえみたいに あわないの。"},"cam":"mid"},
+  {"robo":{"pose":"think"},"say":{"who":"robo","text":"あわない？"},"fx":["ding"]},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"きるたびに、ちょっと かなしく なる。"},"music":"sad","cam":"close","focus":"hana"},
+  {"hana":{"eyes":"sad"},"say":{"who":"hana","text":"わたし、かわっちゃったのかな。"}},
+  {"robo":{"pose":"smile"},"say":{"who":"robo","text":"おきにいりだから、よけい さみしいね。"},"cam":"mid","focus":"both"},
+  {"robo":{"pose":"closed"},"say":{"who":"robo","text":"ふくじゃなく、ハナが ここまで きたんだ。"},"music":"magic","cam":"close","focus":"robo","dur":3},
+  {"robo":{"pose":"cheer"},"say":{"who":"robo","text":"いまの ハナに あう ふくも、ちゃんと あるよ。"},"fx":["sparkles"],"cam":"mid","focus":"both"},
+  {"hana":{"droop":0,"eyes":"happy"},"fx":["glow_hana"],"music":"lullaby","say":{"who":"hana","text":"…うん。あたらしい おきにいり、さがす。"}},
+  {"hana":{"eyes":"open"},"say":{"who":"hana","text":"ロボしずは、ふく なにまい あるの？"},"music":"playful"},
+  {"robo":{"pose":"win"},"say":{"who":"robo","text":"いちまい！ まいにち おきにいり！"},"fx":["ding"]},
+  {"hana":{"eyes":"happy"},"say":{"who":"hana","text":"えっ、あらわないの？"},"sfx":["pop"]},
+  {"robo":{"pose":"shy"},"say":{"who":"robo","text":"あらうと、ちぢむから…ずっと このまま。"},"fx":["sweat"],"cam":"close","focus":"robo"},
+  {"hana":{"eyes":"happy"},"fx":["confetti","hearts"],"music":"happy","cam":"wide","focus":"both","dur":3,"say":{"who":"hana","text":"じゃあ ふたりで ふく、えらぼう。"}}
+ ]}

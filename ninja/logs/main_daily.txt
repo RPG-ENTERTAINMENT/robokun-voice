@@ -1,3 +1,1 @@
-+ python ninja/engine/render.py ninja/out/ep048.json ninja/out/ninja_2026-12-27_0.mp4
-seconds 33.0
-uploaded 48 wsgANLhLzKk {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': '2026-12-27T03:00:00Z'}
+slot already posted 2026-12-27 0
